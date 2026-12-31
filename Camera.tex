@@ -1,0 +1,108 @@
+\section{When irreversibility becomes invisible}
+\label{sec:camera}
+
+\emph{Can a physical system become increasingly irreversible while every observation we make becomes perfectly reversible?} Fix the camera clock. A pattern that makes half a turn between frames ends up in the same position whether it turns clockwise or counterclockwise. Now let it make three half turns instead. In our field this change multiplies the dissipation by nine, yet leaves the probability of every recorded movie unchanged.
+
+\subsection{The role of temporal resolution}
+
+The low-frequency threshold assumes a fixed nonzero local drive. To see why the mechanism matters, consider the uniform-speed drive of Eq.~\eqref{eq:drivesVI} with $\Omega>0$. Figure~\ref{fig:cameraVII} records one realization on five schedules. Each row begins at the same instant. Compare the third and fourth rows. The pictures look similar, but at the fourth spacing even an arbitrarily long movie cannot tell us which way it runs. Reversibility means that every sequence and its reverse have the same joint density. It does not require an individual movie to look the same frame by frame when reversed.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.88\textwidth]{Figure12.pdf}
+\caption{\textbf{When the camera erases the arrow of time.}
+Five recordings of one stationary $16\times16$ field with $b=0.996$ and $\Omega=\pi/4$. We generated the field at the union of the observation times with exact Gaussian transitions. Labels give the interval $h$ and the angle swept by each active plane. Column $j$ records time $jh$, so the duration varies by row. Pixel values share a fixed color scale. The zero evidence at $h=4$ is a property of the distribution of movies. The images alone do not establish it.}
+\label{fig:cameraVII}
+\end{figure*}
+
+\subsection{Two competing time scales}
+
+Each rotating plane has a relaxation time $\tau_k=1/q_b(k)$ and a common half-turn time $H=\pi/\Omega$. Choose its orientation so that the rotation is positive. The normalized lagged covariance in its two real coordinates is
+\begin{equation}
+ e^{-h/\tau_k}
+ \begin{pmatrix}
+ \cos(\Omega h)&-\sin(\Omega h)\\
+ \sin(\Omega h)&\cos(\Omega h)
+ \end{pmatrix}.
+ \label{eq:planeVII}
+\end{equation}
+The prefactor measures how much of the initial pattern survives. Only the sine changes sign on reversal. In Fig.~\ref{fig:cameraVII} the slowest active plane has $\tau_k=16.43$. At $H=4$ its normalized diagonal correlation is about $-0.784$. The first photograph still strongly predicts the second, but it predicts it equally well in either direction.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.99\textwidth]{Figure13.pdf}
+\caption{\textbf{The visibility of the arrow of time.}
+The vertical dotted lines mark half-turn multiples for the field of Fig.~\ref{fig:cameraVII}. (a) Total sampled rate, with a linear scale below $0.01$ and a logarithmic scale above. (b) The lower-left entry of Eq.~\eqref{eq:planeVII} for the slowest active plane. (c) Two-frame Bayes accuracy with and without independent unit-variance pixel noise. Circles show logistic regression on clean pairs. (d) Two independent pairs sharing a playback label, with equal or different intervals. Panel (d) compares equal numbers of frames. The elapsed times differ.}
+\label{fig:visibleVII}
+\end{figure*}
+
+\subsection{Temporal resonances and sampling-induced reversibility}
+
+Assume a finite lattice with at least one active plane. Summing the sampled rates in Eq.~\eqref{eq:filtersVI} gives
+\begin{equation}
+ \sigma_h=\frac{2\sin^2(\Omega h)}{h}
+ \sum_{k\,{\rm active}}\frac{1}{e^{2q_b(k)h}-1}.
+ \label{eq:rateVII}
+\end{equation}
+The sum counts both real coordinates of each plane and is strictly positive. Thus, for $h>0$,
+\begin{equation}
+ \boxed{\begin{aligned}
+ \Omega h\in\pi\mathbb Z
+ &\ \Longleftrightarrow\ C_{\rm asym}(h)=0\\
+ &\ \Longleftrightarrow\ \sigma_h=0\\
+ &\ \Longleftrightarrow\ p_*(h)=1/2 .
+ \end{aligned}}
+ \label{eq:resonanceVII}
+\end{equation}
+At these spacings the sine vanishes at every integer multiple of $h$. By Eq.~\eqref{eq:criterionIV} the entire sampled Gaussian process is reversible. In continuous time $\sigma=\Omega^2\sum_{k\,{\rm active}}1/q_b(k)>0$. For a general collection of frequencies, exact cancellation requires $\nu_k h\in\pi\mathbb Z$ simultaneously for every active mode.
+
+The loss is gradual near a resonance. At fixed lattice size, with $h_n=nH$ and $n\ge1$,
+\begin{equation}
+ \sigma_{h_n+\delta}=
+ \frac{2\Omega^2\delta^2}{h_n}
+ \sum_{k\,{\rm active}}\frac{1}{e^{2q_b(k)h_n}-1}
+ +O(|\delta|^3).
+\end{equation}
+The signed correlation crosses zero linearly. The rate vanishes quadratically because evidence for either sense of rotation contributes positively.
+
+\subsection{The paradox of a reversible movie}
+
+At fixed $h$, take $\Omega_m=(2m+1)\pi/h$ for $m=0,1,\ldots$. The transition mean on every active plane is $-e^{-q_b(k)h}$ times its initial value. The innovation covariance is independent of $m$. These processes have identical sampled laws at all movie lengths, while their physical rates grow as $(2m+1)^2$. This is a concrete example of the ambiguity in reconstructing dynamics from discrete observations~\cite{yue,bauer}.
+
+There is an important difference between recognizing the direction of a recording and inferring what could have produced it. For a stationary continuous-time reversible Markov process with ordinary time reversal, the transition operators $P_t$ are self-adjoint in the stationary inner product. For any real square-integrable centered observable $f$,
+\begin{equation}
+ \mathbb E[f(X_0)f(X_h)]
+ =\langle f,P_h f\rangle
+ =\|P_{h/2} f\|^2\ge0 .
+\end{equation}
+This is the semigroup counterpart of a necessary spectral condition for reversible embedding~\cite{jia}. The negative correlation at an odd half turn excludes every such reversible explanation. Within the specified uniform-speed family it gives the sharp lower bound
+\begin{equation}
+ \sigma\ge(\pi/h)^2\sum_{k\,{\rm active}}1/q_b(k).
+\end{equation}
+This minimum is conditional on the prescribed diffusion, dispersion and active planes. Reversible observations can already certify hidden dissipation~\cite{skin,rodgers}. Rodgers obtained a minimum over finite-dimensional Ornstein--Uhlenbeck sources for a continuous scalar spectral family and a separate finite-lag bound for bounded instantaneous readouts~\cite{rodgers}. For one continuously observed coordinate of a rotating plane his spectral minimum equals the entire plane rate (Supplemental Material). The raw Gaussian amplitudes here are unbounded. Our minimum instead ranges over angular aliases of a specified sampled field. The nonnegative autocorrelation condition is a standard semigroup obstruction. The smallest half turn attains it. At an even half turn the zero-drive process gives the same sampled law. The sign test relies on ordinary detailed balance of the full continuous Markov dynamics. Equilibrium systems with time-odd momenta can have negative position correlations.
+
+\subsection{When perfect classification becomes impossible}
+
+For any finite number of frames at positive spacing, both playback directions have everywhere positive Gaussian densities. Even away from resonance, exact certainty is therefore unavailable. Away from the zeros, however, the mean log odds per transition is $h\sigma_h>0$. Ergodicity of the stable sampled field makes the optimal error tend to zero with movie length. At a resonance the likelihood ratio is one for every movie. With a fair prior no decision rule can beat chance, regardless of training data or recording duration.
+
+
+
+Figure~\ref{fig:visibleVII}(c) repeats the seven-offset logistic experiment at 38 spacings, with 2048 independent training pairs and 8192 independent test pairs per spacing. At $h=3.92,4,4.08$ the population Bayes accuracies are $56.90\%,50\%,56.66\%$. At $h=6$ the optimum returns to $95.42\%$. The learned rule gives $56.47\%,50.46\%,56.20\%$ and $95.03\%$, respectively. We refit at each interval because even the sign of the directional correlation changes across a resonance.
+
+\subsection{Recovering the arrow of time with multiple frame rates}
+
+A second clock can remove the common blind spots. If a nonzero $\Omega$ is invisible at both $h_1$ and $h_2$, then $h_1/h_2$ is a ratio of integers. Thus an irrational ratio excludes exact simultaneous resonances in the ideal model. If $h_1/h_2=p/q$ in lowest terms, write $h_1=p\Delta$ and $h_2=q\Delta$. The common blind frequencies are exactly the nonzero integer multiples of $\pi/\Delta$ in magnitude.
+
+We compare two independent experiments with a shared unknown playback direction. The joint score is the sum of their log odds. Equation~\eqref{eq:accuracyV} applies with the two lists of spectral weights concatenated. At $h=4$, repeating the same interval yields $50\%$ accuracy. Replacing the second interval by $h/\sqrt2$ gives $99.53\%$. All the evidence then comes from the second pair. At $h=6$ the repeated interval instead wins, $99.22\%$ versus $96.10\%$. Multiple rates hedge against unknown resonances. They do not guarantee a better decision at every frequency. For two schedules on the same trajectory the pairs can be dependent and require their joint covariance.
+
+\subsection{Experimental limitations and measurement noise}
+
+Suppose each measured pixel has independent centered Gaussian error of variance $\eta^2$, independent across frames and of the field. The lagged covariance for distinct frames is unchanged, but the measured variance of a mode grows from $1/q_b(k)$ to $1/q_b(k)+\eta^2$. Replacing the normalized correlation by $e^{-q_b(k)h}/(1+\eta^2 q_b(k))$ gives the two-frame weights
+\begin{equation}
+ v_k^{(\eta)}=
+ \frac{4\sin^2(\nu_k h)}
+ {e^{2q_b(k)h}(1+\eta^2 q_b(k))^2-1}.
+\end{equation}
+At $h=6$, unit noise variance reduces optimal accuracy from $95.42\%$ to $93.11\%$. Noise preserves the exact zeros. The noisy movie generally has memory, so the two-frame divergence divided by $h$ need not equal its full path rate~\cite{ghosal}.
+
+Real clocks have finite precision. Even ideal incommensurate intervals admit near coincidences. Long intervals can also erase memory at both rates. A practical test should record time stamps, vary the interval around a suspected zero, and look for a sign change in the cross-correlation while the diagonal correlation remains appreciable. Such a measurement distinguishes synchronization from simple loss of memory in this model.

@@ -1,0 +1,23 @@
+% Adapted from APS apstemplate.tex (REVTeX 4.2 distribution).
+% Replace reprint by preprint for a single-column working copy.
+\documentclass[aps,physrev,longbibliography,reprint,floatfix,groupedaddress,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\begin{document}
+\title{Detecting the Arrow of Time in Gaussian Random Fields Near Criticality}
+\author{Alexandre L. M. Levada}
+\affiliation{Department of Computing, Federal University of S\~ao Carlos, S\~ao Carlos, SP, Brazil}
+\begin{abstract}
+How many spatial modes of a Gaussian random field must we observe to tell which of two images came first? We consider a stationary scalar field on a two-dimensional lattice with a local asymmetric drift. An observer retains a disk of long wavelengths at a fixed frame interval. We first assume known dynamics. The optimal decision combines signed areas traced by pairs of field amplitudes. At fixed distance from criticality, reaching any fixed accuracy strictly between chance and certainty requires a number of real Fourier coordinates proportional to the square root of the number of sites. In the critical window a bounded number suffices, and any diverging subextensive disk yields vanishing error while capturing a vanishing share of entropy production. When the two independent pairs share an unknown nonzero local drift, one labeled pair calibrates the direction of playback for the other. Pooling signed areas then yields vanishing error under the same spatial scaling as the known-drift classifier. A contrasting nonlocal drive makes even complete movies reversible at resonant frame intervals. These results separate the spatial information needed to recognize the arrow of time from the dissipation that generates it.
+\end{abstract}
+\maketitle
+\input{Introduction}
+\input{Anatomy}
+\input{Dynamics}
+\input{Visibility}
+\input{Learning}
+\input{Spectrum}
+\input{Camera}
+\input{Discussion}
+\input{Declarations}
+\bibliography{references}
+\end{document}

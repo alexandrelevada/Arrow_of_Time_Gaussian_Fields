@@ -1,0 +1,222 @@
+\section{The anatomy of a Gaussian random field}
+\label{sec:anatomy}
+
+\subsection{From random pixels to interacting systems}
+
+Pick a square of sixteen pixels in the first image of
+Fig.~\ref{fig:blocks} and average their values. Positive and
+negative fluctuations tend to cancel. If each pixel has unit
+variance and the pixels are independent, the standard deviation
+of their average is just $1/4$. Now repeat the experiment on
+the last image. Neighboring pixels often fluctuate in the same
+direction, so entire patches of color survive averaging.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.98\textwidth]{Figure2.pdf}
+\caption{\textbf{From independent pixels to collective fluctuations.}
+Top row, five Gaussian fields on a periodic $64\times64$ lattice.
+The coupling $b=\beta/\beta_c$ increases from left to right.
+Each column uses the same underlying white noise, filtered
+according to Eq.~\eqref{eq:filter}. The columns compare
+different systems at a single time. Bottom row, each
+square shows the mean of a nonoverlapping $4\times4$ block
+above it. All panels use one color scale in units of the
+conditional standard deviation. Values beyond the endpoints
+are clipped for display only.}
+\label{fig:blocks}
+\end{figure*}
+
+A random field assigns a random variable $X_i$ to each site
+$i$. A single image is one draw from their joint distribution.
+In a Gaussian field every linear combination of the pixel
+values is Gaussian, including the average we just measured.
+Its variance provides a simple way to see what neighboring
+sites share. For a block $\mathcal B$ of $m$ sites,
+\begin{equation}
+ \operatorname{Var}(\overline X_{\mathcal B})
+ =\frac{1}{m^2}\sum_{i,j\in\mathcal B} C_{ij},
+ \qquad C_{ij}=\operatorname{Cov}(X_i,X_j).
+ \label{eq:block}
+\end{equation}
+There are $m$ diagonal terms and $m(m-1)$ terms involving
+distinct pixels. Even modest correlations can matter when
+many sites contribute to the same measurement.
+
+\subsection{Local interactions and global spatial organization}
+
+How could pixels on opposite sides of an image become
+correlated if each interacts with only a few neighbors?
+Consider an $L\times L$ square lattice with $N=L^2$ sites,
+$L\geq3$, and unit spacing. Opposite edges are identified.
+Each site has four axial and four diagonal neighbors. Let
+$G$ be the symmetric adjacency matrix of this graph and
+$\mathcal N_i$ the neighbors of $i$.
+
+Cover one pixel and try to predict its value from all the
+others. In the model used here the best mean-square prediction
+is the average of its eight neighbors multiplied by a coupling
+$b$. The remaining uncertainty has unit variance. In symbols,
+\begin{equation}
+ X_i\mid X_{-i}\sim\mathcal N\left(
+ \frac{b}{8}\sum_{j\in\mathcal N_i} X_j,\,1\right).
+ \label{eq:localfield}
+\end{equation}
+This spatial Markov property concerns the missing pixel in
+a \emph{single} picture~\cite{besag,rue}. The temporal Markov
+property in Sec.~\ref{sec:intro} concerns the next picture in
+a movie. Equation~\eqref{eq:localfield} leaves the rule for
+generating the next picture unspecified.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.915\textwidth]{Figure3.pdf}
+\caption{\textbf{The same field seen at different spatial scales.}
+(a) The last field in Fig.~\ref{fig:blocks}, with $b=0.999$.
+(b) The contribution from the 13 Fourier indices with
+$n_x^2+n_y^2\le4$, including the uniform mode. (c) All remaining
+modes. The fields in (b) and (c) add to (a) before display
+clipping. The lower panels show ensemble predictions on the
+same lattice. (d) Normalized covariance along a horizontal line.
+The legend gives the second-moment length in lattice units.
+(e) Mean Fourier power on the horizontal frequency axis, on a
+logarithmic vertical scale. Shading marks the part of that axis
+included in (b). Line styles and colors match panel (d).}
+\label{fig:waves}
+\end{figure*}
+
+\subsection{The Gaussian Markov random field model}
+
+For the centered field, the joint law consistent with these
+conditionals is~\cite{besag,rue,lev1}
+\begin{align}
+ p_b(x)&=\frac{(\det Q_b)^{1/2}}{(2\pi)^{N/2}}
+             \exp[-x^\top Q_b x/2],\\
+ Q_b&=I-bG/8,\qquad C_b=Q_b^{-1}.
+ \label{eq:precision}
+\end{align}
+Completing the square in $x_i$ gives Eq.~\eqref{eq:localfield}.
+The diagonal of the precision matrix $Q_b$ fixes the
+conditional variance. The diagonal of $C_b$ gives the
+variance of a pixel when its neighbors are unknown.
+
+The largest eigenvalue of $G$ is eight, attained by the
+uniform pattern. With the convention $Q_b=I-\beta G$,
+the positive stability boundary is $\beta_c=1/8$, so
+$b=8\beta$. We restrict attention to $0\le b<1$.
+Figure~\ref{fig:movies} uses $b=0.996$ and the independent
+temporal persistence parameter $a=0.94$.
+
+The inverse in Eq.~\eqref{eq:precision} explains how local
+interactions reach distant sites. Put $P_{\rm w}=G/8$,
+the transition matrix of a walk that chooses one of the eight
+neighbors uniformly. Then
+\begin{equation}
+ C_b=\sum_{\ell=0}^\infty b^\ell P_{\rm w}^{\,\ell}.
+ \label{eq:walks}
+\end{equation}
+The entry $(P_{\rm w}^{\,\ell})_{ij}$ is the probability
+of reaching $j$ from $i$ in $\ell$ steps. Longer walks carry
+more weight as $b$ approaches one. The walk is a way of
+counting spatial connections. Its steps have no assigned
+duration in the physical movie.
+
+\subsection{Entropy, correlations, and spatial structure}
+
+The last image in Fig.~\ref{fig:blocks} looks more organized.
+Does it have lower entropy? For continuous variables the
+answer depends on which scale is held fixed. Using natural
+logarithms and the same field units throughout, the joint
+Gaussian differential entropy per site is~\cite{cover}
+\begin{equation}
+ \frac{H_b}{N}=\frac12\log(2\pi e)
+              -\frac{1}{2N}\log\det Q_b .
+ \label{eq:spatialentropy}
+\end{equation}
+For our choice of unit conditional variance, differentiating
+and using $C_bQ_b=I$ gives
+\begin{equation}
+ \frac{d}{db}\frac{H_b}{N}=
+ \frac{V_b-1}{2b},\qquad V_b=(C_b)_{ii},\quad b>0 .
+ \label{eq:entropychange}
+\end{equation}
+Translation invariance makes $V_b$ the same at every site.
+In Eq.~\eqref{eq:walks}, the walk can return to its starting
+point in two steps. Thus $V_b>1$ for $b>0$, and the joint
+entropy increases.
+
+To separate the effect of amplitude, compare the field with
+independent pixels having the same individual distributions.
+The relative entropy to that product law, called the total
+correlation, is
+\begin{equation}
+ \frac{\mathcal I_b}{N}=
+ \frac12\log(2\pi e V_b)-\frac{H_b}{N}.
+ \label{eq:dependence}
+\end{equation}
+On our $64\times64$ lattice, increasing $b$ from zero to
+$0.999$ raises $V_b$ from 1 to 2.280 and $H_b/N$ from
+1.419 to 1.486 nats. The total correlation per site rises
+from zero to 0.345 nats. If we rescale each field to unit
+marginal variance, its entropy per site instead falls by
+exactly those 0.345 nats. The apparent paradox arises because
+a single pixel becomes more variable while its neighbors
+become more informative about it.
+
+
+
+\subsection{The emergence of collective fluctuations}
+
+One wave can change thousands of pixels at once. To see
+which waves matter, expand the field in an orthonormal Fourier
+basis with $k=2\pi(n_x,n_y)/L$. Write $c_i=\cos k_i$.
+The eight neighbors give the precision eigenvalue $q_b(k)$
+and the mean power $S_b(k)$,
+\begin{align}
+ q_b(k)&=1-\frac b4(c_x+c_y+2c_xc_y),\\
+ S_b(k)&=\mathbb E|\widehat X(k)|^2=1/q_b(k).
+ \label{eq:power}
+\end{align}
+For a real field, opposite Fourier coefficients are complex
+conjugates. Starting with independent standard normal pixels
+$\eta$, we generate each panel of Fig.~\ref{fig:blocks} by
+\begin{equation}
+ \widehat X_b(k)=\widehat\eta(k)/\sqrt{q_b(k)} .
+ \label{eq:filter}
+\end{equation}
+At $b=0.999$, the 13 indices in Fig.~\ref{fig:waves}(b)
+carry $28.0\%$ of the expected total power, compared with
+$13/4096\simeq0.32\%$ for independent pixels. These percentages
+refer to ratios of ensemble means. An individual picture can
+give a different fraction.
+
+At long wavelengths,
+$q_b(k)=1-b+(3b/8)|k|^2+O(|k|^4)$.
+A convenient spatial scale is the second-moment correlation
+length. In this model the usual two-wave-number expression
+simplifies exactly. With $k_1=(2\pi/L,0)$,
+\begin{equation}
+ \xi_b^2=
+ \frac{S_b(0)/S_b(k_1)-1}{4\sin^2(\pi/L)}
+ =\frac{3b}{8(1-b)} .
+ \label{eq:xi}
+\end{equation}
+It grows from 1.84 lattice spacings at $b=0.9$ to 19.36
+at $b=0.999$. On a finite torus this parameter measures
+the width of the spectral peak. Periodic wraparound and
+the uniform mode affect correlations at large separations.
+
+There is a limit to this construction. At $b=1$ the uniform
+mode has zero restoring strength, and the unconstrained
+finite-volume Gaussian density cannot be normalized. We
+approach this boundary from below. No choice of a symmetry-broken
+phase is involved.
+
+Does the growth of these collective patterns give the movie
+a direction? For every $b<1$ in our range, inserting $C_b$
+into Eq.~\eqref{eq:refresh} produces a reversible stationary
+movie. Applying the shift in Eq.~\eqref{eq:lag} produces an
+irreversible one at the original frame rate. Every point on
+the curves in Fig.~\ref{fig:waves} is shared by the two movies.
+To find where their arrows of time differ, we must specify
+how one configuration evolves into the next.

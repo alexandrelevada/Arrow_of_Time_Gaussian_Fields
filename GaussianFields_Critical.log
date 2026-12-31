@@ -1,0 +1,433 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.9.29)  31 DEC 2026 10:52
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**GaussianFields_Critical.tex
+(./GaussianFields_Critical.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/revtex/revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ Copyright (c) 2019 American Physical Society.
+ mailto:revtex@aps.org
+ Licensed under the LPPL:
+http://www.ctan.org/tex-archive/macros/latex/base/lppl.txt
+ Arthur Ogawa <arthur_ogawa at sbcglobal dot net>
+ Based on work by David Carlisle <david at dcarlisle.demon.co.uk>
+ Version (4.2d--4.2f): Modified by Mark Doyle and Phelype Oleinik
+ .
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+LaTeX Info: Redefining \@centercr on input line 356.
+Class revtex4-2 Info: Repairing hyperref-unfriendly LaTeX definition of \mpfoot
+note on input line 492.
+Class revtex4-2 Info: Repairing broken LateX \@sect on input line 814.
+\intertabularlinepenalty=\count275
+\@tbpen=\count276
+\@arstrutbox@hline=\box53
+Class revtex4-2 Info: Repairing broken LaTeX \@xbitor on input line 1845.
+Class revtex4-2 Info: Making \typeout \long on input line 2110.
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+\c@affil=\count277
+\c@collab=\count278
+\absbox=\box54
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+\c@linecount=\count279
+\output@latex=\toks17
+\box@size@1=\box55
+\box@size@2=\box56
+\@protection@box=\box57
+\@topmark@saved=\toks18
+\footins@saved=\box58
+\footins@recovered=\box59
+\column@recovered=\box60
+\pagesofar=\box61
+\footsofar=\box62
+\pagegrid@col=\count280
+Class revtex4-2 Info: Overriding \@vspace, \@vspacer, \@no@pgbk, \@newline, and
+ \\  on input line 5676.
+\c@part=\count281
+\c@section=\count282
+\c@subsection=\count283
+\c@subsubsection=\count284
+\c@paragraph=\count285
+\c@subparagraph=\count286
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\c@figure=\count287
+\fbox@1=\box63
+\c@table=\count288
+\fbox@2=\box64
+\c@video=\count289
+\fbox@4=\box65
+\@bibdataout=\write3
+\widetext@top=\box66
+\widetext@bot=\box67
+Class revtex4-2 Info: Selecting society aps on input line 7669.
+(/usr/share/texlive/texmf-dist/tex/latex/revtex/aps4-2.rtx
+File: aps4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for documentatio
+n)
+Class revtex4-2 Info: RevTeX society APS selected on input line 40.
+)
+Class revtex4-2 Info: Selecting journal physrev on input line 7671.
+Class revtex4-2 Info: APS unified Physical Review journal style selected on inp
+ut line 7672.
+
+(/usr/share/texlive/texmf-dist/tex/latex/revtex/aps10pt4-2.rtx
+File: aps10pt4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for document
+ation)
+Class revtex4-2 Info: RevTeX pointsize 10pt selected on input line 39.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty
+Package: textcase 2025/02/16 v1.05 Text only upper/lower case changing (DPC)
+Package textcase Info: Defining Legacy names on input line 20.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks19
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks20
+\ex@=\dimen148
+)
+LaTeX Info: Redefining \text on input line 28.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen149
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count290
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count291
+\leftroot@=\count292
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count293
+\DOTSCASE@=\count294
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box68
+\strutbox@=\box69
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen150
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count295
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count296
+\dotsspace@=\muskip17
+\c@parentequation=\count297
+\dspbrk@lvl=\count298
+\tag@help=\toks21
+\row@=\count299
+\column@=\count300
+\maxfields@=\count301
+\andhelp@=\toks22
+\eqnshift@=\dimen151
+\alignsep@=\dimen152
+\tagshift@=\dimen153
+\tagwidth@=\dimen154
+\totwidth@=\dimen155
+\lineht@=\dimen156
+\@envbody=\toks23
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks24
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip54
+\bibsep=\skip55
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count302
+)
+Class revtex4-2 Info: Repairing natbib's \BibitemShut on input line 7676.
+
+(/usr/share/texlive/texmf-dist/tex/latex/revtex/revsymb4-2.sty
+Package: revsymb4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for docum
+entation)
+LaTeX Info: Redefining \frak on input line 104.
+LaTeX Info: Redefining \Bbb on input line 120.
+LaTeX Info: Redefining \REV@mathfrak on input line 128.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks25
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen157
+\Gin@req@width=\dimen158
+)
+Class revtex4-2 Info: Unrecognized LaTeX tabular. Please update this document c
+lass! (Proceeding with fingers crossed.) on input line 5.
+Class revtex4-2 Info: cite was not loaded (OK!) on input line 5.
+Class revtex4-2 Info: mcite was not loaded (OK!) on input line 5.
+Class revtex4-2 Info: multicol was not loaded (OK!) on input line 5.
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count303
+)
+(./GaussianFields_Critical.aux)
+\openout1 = `GaussianFields_Critical.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 5.
+LaTeX Font Info:    ... okay on input line 5.
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count304
+\scratchdimen=\dimen159
+\scratchbox=\box70
+\nofMPsegments=\count305
+\nofMParguments=\count306
+\everyMPshowfont=\toks26
+\MPscratchCnt=\count307
+\MPscratchDim=\dimen160
+\MPnumerator=\count308
+\makeMPintoPDFobject=\count309
+\everyMPtoPDFconversion=\toks27
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+\openout3 = `GaussianFields_CriticalNotes.bib'.
+
+
+(./Introduction.tex
+<Figure1.pdf, id=1, 476.04694pt x 310.36879pt>
+File: Figure1.pdf Graphic file (type pdf)
+<use Figure1.pdf>
+Package pdftex.def Info: Figure1.pdf  used on input line 21.
+(pdftex.def)             Requested size: 474.29626pt x 309.23616pt.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 33.
+
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 33.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+<Budget.pdf, id=2, 509.15192pt x 220.99162pt>
+File: Budget.pdf Graphic file (type pdf)
+<use Budget.pdf>
+Package pdftex.def Info: Budget.pdf  used on input line 59.
+(pdftex.def)             Requested size: 494.70062pt x 214.72916pt.
+ [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2 <./Figure1.pdf>]) (.
+/Anatomy.tex
+<Figure2.pdf, id=60, 494.89296pt x 235.45221pt>
+File: Figure2.pdf Graphic file (type pdf)
+<use Figure2.pdf>
+Package pdftex.def Info: Figure2.pdf  used on input line 16.
+(pdftex.def)             Requested size: 499.79782pt x 237.79048pt.
+ [3 <./Budget.pdf>]
+<Figure3.pdf, id=151, 483.43234pt x 316.57156pt>
+File: Figure3.pdf Graphic file (type pdf)
+<use Figure3.pdf>
+Package pdftex.def Info: Figure3.pdf  used on input line 73.
+(pdftex.def)             Requested size: 466.64658pt x 305.59106pt.
+ [4 <./Figure2.pdf>] [5 <./Figure3.pdf>]) (./Dynamics.tex
+<Figure4.pdf, id=234, 500.47842pt x 152.69035pt>
+File: Figure4.pdf Graphic file (type pdf)
+<use Figure4.pdf>
+Package pdftex.def Info: Figure4.pdf  used on input line 20.
+(pdftex.def)             Requested size: 494.70062pt x 150.92857pt.
+ [6]
+<Figure5.pdf, id=238, 509.34538pt x 412.1154pt>
+File: Figure5.pdf Graphic file (type pdf)
+<use Figure5.pdf>
+Package pdftex.def Info: Figure5.pdf  used on input line 71.
+(pdftex.def)             Requested size: 484.49844pt x 392.01047pt.
+
+[7 <./Figure4.pdf>] [8 <./Figure5.pdf>]) (./Visibility.tex
+<Figure6.pdf, id=304, 441.69453pt x 332.44627pt>
+File: Figure6.pdf Graphic file (type pdf)
+<use Figure6.pdf>
+Package pdftex.def Info: Figure6.pdf  used on input line 20.
+(pdftex.def)             Requested size: 453.89969pt x 341.6372pt.
+<Figure7.pdf, id=305, 453.99792pt x 394.61328pt>
+File: Figure7.pdf Graphic file (type pdf)
+<use Figure7.pdf>
+Package pdftex.def Info: Figure7.pdf  used on input line 68.
+(pdftex.def)             Requested size: 433.50311pt x 376.81934pt.
+ [9] [10 <./Figure6.pdf>] [11 <./Figure7.pdf>]) (./Learning.tex
+<Figure8.pdf, id=377, 488.10321pt x 237.69414pt>
+File: Figure8.pdf Graphic file (type pdf)
+<use Figure8.pdf>
+Package pdftex.def Info: Figure8.pdf  used on input line 17.
+(pdftex.def)             Requested size: 494.70062pt x 240.91061pt.
+ [12]
+Underfull \hbox (badness 10000) in paragraph at lines 70--72
+\OT1/cmr/m/n/10 Indeed the in-te-grand is the ex-pec-ta-tion of
+ []
+
+<Figure9.pdf, id=381, 447.32759pt x 310.46219pt>
+File: Figure9.pdf Graphic file (type pdf)
+<use Figure9.pdf>
+Package pdftex.def Info: Figure9.pdf  used on input line 77.
+(pdftex.def)             Requested size: 494.70062pt x 343.3475pt.
+[13 <./Figure8.pdf>]) (./Spectrum.tex [14 <./Figure9.pdf>]
+<Figure10.pdf, id=440, 463.27315pt x 240.76477pt>
+File: Figure10.pdf Graphic file (type pdf)
+<use Figure10.pdf>
+Package pdftex.def Info: Figure10.pdf  used on input line 55.
+(pdftex.def)             Requested size: 499.79782pt x 259.75755pt.
+ [15]
+Underfull \hbox (badness 2245) in paragraph at lines 82--83
+[]\OT1/cmr/m/n/10 As $\OML/cmm/m/it/10 b$ \OT1/cmr/m/n/10 ap-proaches one, broa
+d fluc-tu-a-tions per-sist
+ []
+
+[16 <./Figure10.pdf>]
+<Figure11.pdf, id=487, 442.62167pt x 320.79648pt>
+File: Figure11.pdf Graphic file (type pdf)
+<use Figure11.pdf>
+Package pdftex.def Info: Figure11.pdf  used on input line 113.
+(pdftex.def)             Requested size: 499.79782pt x 362.25594pt.
+<Tests.pdf, id=488, 592.61403pt x 426.39299pt>
+File: Tests.pdf Graphic file (type pdf)
+<use Tests.pdf>
+Package pdftex.def Info: Tests.pdf  used on input line 155.
+(pdftex.def)             Requested size: 499.79782pt x 359.61855pt.
+ [17]) (./Camera.tex [18 <./Figure11.pdf>]
+<Figure12.pdf, id=520, 478.5542pt x 349.15059pt>
+File: Figure12.pdf Graphic file (type pdf)
+<use Figure12.pdf>
+Package pdftex.def Info: Figure12.pdf  used on input line 12.
+(pdftex.def)             Requested size: 448.80249pt x 327.45573pt.
+ [19 <./Tests.pdf>]
+<Figure13.pdf, id=618, 438.65407pt x 314.31763pt>
+File: Figure13.pdf Graphic file (type pdf)
+<use Figure13.pdf>
+Package pdftex.def Info: Figure13.pdf  used on input line 33.
+(pdftex.def)             Requested size: 504.9028pt x 361.80777pt.
+ [20 <./Figure12.pdf>] [21 <./Figure13.pdf>]) (./Discussion.tex [22]
+[23]) (./Declarations.tex [24]) (./GaussianFields_Critical.bbl
+Underfull \hbox (badness 1194) in paragraph at lines 112--117
+ \OT1/cmr/m/n/9 lib-rium sta-tion-ary states of ornstein--uhlenbeck pro-
+ []
+
+
+Underfull \hbox (badness 3713) in paragraph at lines 280--286
+ []\OT1/cmr/m/n/9 Z. Yue, J. Thun-berg, L. Ljung, Y. Yuan, and
+ []
+
+
+Underfull \hbox (badness 1221) in paragraph at lines 299--303
+ \OT1/cmr/m/it/9 The-ory and Ap-pli-ca-tions \OT1/cmr/m/n/9 (Chap-man and Hall/
+CRC,
+ []
+
+[25]) [26] (./GaussianFields_Critical.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 5018 strings out of 467533
+ 70917 string characters out of 5422138
+ 509487 words of memory out of 5000000
+ 33877 multiletter control sequences out of 15000+600000
+ 634126 words of font info for 65 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 71i,12n,79p,1388b,421s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share
+/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share
+/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/share/texliv
+e/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmti9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/symbols/msbm10.pfb>
+Output written on GaussianFields_Critical.pdf (26 pages, 2829938 bytes).
+PDF statistics:
+ 833 PDF objects out of 1000 (max. 8388607)
+ 382 compressed objects within 4 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 76 words of extra memory for PDF output out of 10000 (max. 10000000)
+

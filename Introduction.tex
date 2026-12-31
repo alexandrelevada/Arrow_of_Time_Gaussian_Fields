@@ -1,0 +1,138 @@
+\section{Introduction}
+\label{sec:intro}
+
+Imagine receiving two images of a fluctuating field in random order. The camera can resolve broad patches, but it blurs fine detail. As the field grows, must the camera resolve more and more patterns to tell which image came first? Or can the largest fluctuations alone reveal the arrow of time?
+
+Cover all but the first column of Fig.~\ref{fig:movies}.
+The two pictures are identical. Now uncover the remaining
+columns and follow a patch of color. In the upper row the patch
+gradually changes shape. In the lower row it also travels to the
+right. If we played both movies backward, how could we tell?
+
+A reader might look for a feature that grows sharper or fades
+away. In a stationary movie, however, patches form as often as
+they disappear in the long run. Even a perfect inventory of the
+shapes present in a single image can miss a persistent direction
+of motion. A more revealing question is where to look in the
+next frame for a fluctuation seen here and now.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.93\textwidth]{Figure1.pdf}
+\caption{\textbf{Two movies, one snapshot distribution.}
+(a) A stationary Gaussian field relaxes on a periodic $64\times64$
+lattice ($a=0.94$, $b=0.996$). (b) At frame $n$ the same realization is shifted $8n$
+sites to the right, wrapping at the edge. Both rows use one color
+scale, with blue and orange for negative and positive fluctuations.
+Corresponding frames have identical Fourier magnitudes.
+(c) The theoretical correlation between a site now and a site
+a horizontal distance $d$ away one frame later peaks at $d=0$
+in A and $d=8$ in B. Compare frames 0 and 4 alone. A shift of
+32 sites to the right is also a shift of 32 sites to the left.
+The two directions of playback then have identical laws within
+each row, although the rows remain distinguishable from each other.}
+\label{fig:movies}
+\end{figure*}
+
+This distinction has a physical counterpart. A stationary
+density describes how often the system visits different
+configurations. A current describes how probability moves
+among them. Measurements of fluctuating filaments, for example,
+have revealed broken detailed balance through currents in a
+space of shapes~\cite{battle}. In stochastic thermodynamics,
+comparing the probabilities of a trajectory and its reverse
+gives a quantitative measure of irreversibility
+\cite{maes,seifert,dc}. Interpreting this comparison as physical
+entropy production requires the appropriate reversal of the
+physical variables and local detailed balance. Throughout this
+article the field values are even under time reversal, and
+playback reverses frame order while keeping the spatial axes fixed.
+
+\subsection*{How many patterns are enough?}
+
+Our camera is an ideal spatial filter. It keeps complete circles of Fourier frequencies up to a cutoff, including their interiors. We count the $M$ real amplitudes retained from each frame of an $N$-site field. Measuring one such amplitude can require access to the entire sample. Our budget therefore counts the numbers delivered to the observer per frame. It makes no claim about the number of physical sensors needed to obtain them.
+
+Figure~\ref{fig:budget} previews the main result. For a local drift on an $L\times L$ lattice, $N=L^2$, fix the time between pictures and ask for $90\%$ correct decisions under equal prior odds. At fixed distance from criticality the required budget eventually grows in proportion to $L$. When the correlation length instead grows in proportion to $L$, the same target can be met with a bounded budget. In this regime every sufficiently broad collection of long waves has a chance to reveal motion, even though these waves need not account for much of the dissipation.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.97\textwidth]{Budget.pdf}
+\caption{\textbf{How criticality changes the cost of reading two images.}
+(a) Smallest complete low-frequency disk reaching $90\%$ Bayes accuracy. The vertical scale is logarithmic. (b) Accuracy if the camera always reports 941 real Fourier coordinates per frame. The horizontal axis is logarithmic in both panels. Only the distance $m=1-b$ from the stability boundary changes between curves. The local drive is $\omega=0.03$ and the interval is $h=3$. Points come from numerical integration of the Gaussian decision probabilities. The finite-size curves need not be monotone. The budget is optimal only among nested disks.}
+\label{fig:budget}
+\end{figure*}
+
+We distinguish reaching a fixed target from driving the error all the way to zero. The latter requires a growing budget even in our critical window. The important change is how slowly it may grow.
+
+\subsection*{A movie we can reverse exactly}
+
+Here is a recipe for making the two movies. Let $C$ be a
+positive definite translation-invariant spatial covariance and
+let $\xi_n$ be independent centered Gaussian images of covariance
+$C$. Start independently with $X_0$ drawn from the same law.
+For $0<a<1$, generate the upper row by
+\begin{equation}
+ X_{n+1}=aX_n+\sqrt{1-a^2}\,\xi_{n+1}.
+ \label{eq:refresh}
+\end{equation}
+The first term preserves part of the previous frame. The
+second restores exactly the variance lost in the first.
+The covariance of two consecutive images is $aC$ in either
+order. Since their joint law is Gaussian, exchanging the two
+images preserves that law. The Markov property extends this
+symmetry to a movie of any length.
+
+Let $P$ shift an image eight sites to the right. For the lower
+row set $Y_n=P^nX_n$. Translation invariance gives
+$PCP^\top=C$, so each frame still has law $\mathcal N(0,C)$.
+We have deliberately coupled the two movies to make the
+displacement visible. With independent realizations the
+equality of their snapshot laws would still hold.
+
+What changes between frames? For a centered stationary movie
+$Z_n$, define $K_m=\mathbb E[Z_{n+m}Z_n^\top]$. In our example,
+\begin{equation}
+ K_m^{A}=a^m C,\qquad K_m^{B}=a^m P^m C,\quad m\geq 0 .
+ \label{eq:lag}
+\end{equation}
+Reversing playback transposes $K_m$. A positive fluctuation
+in B predicts a similar fluctuation eight sites to the right
+one frame later. In reverse it predicts one eight sites to the
+left. This difference is visible in the displacement of the
+peak in Fig.~\ref{fig:movies}(c). Asymmetries of two-time
+correlations are established probes of nonequilibrium dynamics
+\cite{ohga,gl}.
+
+Now keep frames $0,4,8,\ldots$. Since $P^4=P^{-4}$, every
+retained lag has a symmetric covariance. The joint distribution
+of any finite collection of Gaussian frames is fixed by its
+mean and covariance. The sampled movie is therefore exactly
+reversible. Recording more frames at this same interval cannot
+recover their direction. An observer can still tell the two
+rows apart by their correlations at lag four. Identifying
+the movie and identifying its direction are different tasks.
+
+\subsection*{From a moving pattern to a physical current}
+
+The shift is a discrete example of what a camera can miss.
+It specifies no unique motion between exposures. To ask how
+much entropy a physical system produces during that time, we
+will specify continuous Langevin dynamics and compare distinct
+currents that preserve a common Gaussian field law~\cite{gl}.
+This separates the geometry of the stationary distributions
+studied in Gaussian random fields~\cite{lev1,lev2} from the
+evidence for time reversal carried by their trajectories.
+
+The same comparison can be posed as a classification problem.
+Given a movie with equal prior odds of forward and backward
+playback, what is the best decision rule, and which correlations
+does it use? Likelihood-based decisions and learned classifiers
+have connected this task to dissipation~\cite{feng,decision,seif}.
+The Gaussian setting lets us write down the optimal score and
+ask how much of it survives imperfect observation. Even when
+a score averages to a large positive value, a single short
+record may favor the wrong direction.
+
+The physical question is whether a large fluctuation is useful because it is bright, because it persists, or because it moves in a preferred direction. Spectral studies have resolved irreversibility across wavelengths and oscillatory modes~\cite{nardini,seara,sek}. Dissipation near criticality has also been studied in active fields~\cite{cc}. In our setting, critical slowing down can prolong the memory of a pattern~\cite{critical}. We ask how these effects determine a decision from two frames. We first construct a spatially coupled Gaussian field, introduce a local drive and identify the signed areas that enter its optimal decision. We then derive the observation threshold in Sec.~\ref{sec:spectrum}.
+
+A second drive shows where the spatial argument stops. Time-symmetric observations can constrain dissipation hidden by coarse graining~\cite{skin}. Related questions arise in reversible embedding~\cite{jia}, stroboscopic inference~\cite{bauer} and the inference of hidden sources from scalar spectra~\cite{rodgers}. We show how even a full spatial record can lose all directional evidence when the camera clock is synchronized with the motion~\cite{cisneros,yue}.

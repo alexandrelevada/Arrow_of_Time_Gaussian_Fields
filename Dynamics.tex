@@ -1,0 +1,132 @@
+\section{Different dynamics, identical snapshots}
+\label{sec:dynamics}
+
+\emph{How much can we learn about the arrow of time if we know everything about the stationary distribution of a physical system?}
+Imagine receiving a photograph from each of a million independent runs of an experiment. Every pixel is measured exactly. Now trade those photographs for just two, taken a short time apart in the same run. What could the second experiment reveal that the first one cannot?
+
+\subsection{How does a random field evolve?}
+
+The spatial model tells us how to predict a missing pixel from its neighbors. We can turn this prediction into a physical rule for motion. Let each pixel relax toward its predicted value while receiving independent random kicks. A pixel brighter than its neighbors predict will tend to dim. How quickly it dims sets our unit of time.
+
+We keep the periodic lattice and the distribution $p_b$ of Eq.~\eqref{eq:precision}, with $0\le b<1$. We now specify a continuous-time model, distinct from the discrete updates of Fig.~\ref{fig:movies}. Write the $N$ pixel values as a column $X_t$ and let
+\begin{equation}
+ dX_t=B X_t\,dt+\sqrt{2}\,dW_t,\qquad X_0\sim p_b .
+ \label{eq:fieldOU}
+\end{equation}
+Here $W_t$ has $N$ independent standard Brownian components independent of $X_0$. We use dimensionless units with diffusion matrix $I$ and treat every field amplitude as even under time reversal. The matrix $B$ specifies how each pixel responds to the current image.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.97\textwidth]{Figure4.pdf}
+\caption{\textbf{The same probability landscape, different probability currents.}
+The two axes are the amplitudes of two fluctuating coordinates. Shading shows $p(x)/p(0)$ for a standard bivariate Gaussian. White circles mark equal densities. Arrows show the stationary current $\omega(-x_2,x_1)^\top p(x)$ on a common scale. A point near the center is visited often but moves little under the rotational drift. Far away the drift is strong but visits are rare. The current is largest at unit radius. The rates below the panels are in nats per unit time.}
+\label{fig:currents}
+\end{figure*}
+
+\subsection{A reversible Gaussian dynamics}
+
+For the relaxation rule just described, $B=-Q_b$. The deterministic drift at site $i$ is
+\begin{equation}
+ (-Q_b x)_i=-x_i+\frac{b}{8}\sum_{j\sim i}x_j .
+\end{equation}
+The second term is precisely the conditional mean in Eq.~\eqref{eq:localfield}. Although individual pixels keep fluctuating, there is no preferred direction of travel through the space of images. Indeed, at density $p_b$ the probability current is
+\begin{equation}
+ J(x)=Bx\,p_b(x)-\nabla p_b(x)=(B+Q_b)x\,p_b(x).
+ \label{eq:configcurrent}
+\end{equation}
+The drift and diffusion contributions cancel at every configuration. This is detailed balance for the overdamped dynamics considered here~\cite{gl,dc}. In particular, watching a region brighten and then fade is as probable as watching the same sequence in reverse.
+
+\subsection{Introducing irreversible circulation}
+
+Consider first two independent coordinates of unit variance. Add a drift that turns the vector $(x_1,x_2)$ through a right angle and scales it by $\omega$. The extra drift is tangent to every circle in Fig.~\ref{fig:currents}. It carries probability around the center without moving it between circles. A long exposure recording only occupancy loses the sense of rotation.
+
+How can we create circulation in a field with just one number per site? Give the left and right neighbors slightly different weights, as in asymmetric Gaussian spin dynamics~\cite{gl}. With $e_x$ one step to the right, define
+\begin{align}
+ (Sx)_i&=\tfrac12(x_{i-e_x}-x_{i+e_x}),\\
+ B_\omega&=-Q_b+\omega S .
+ \label{eq:asymdrift}
+\end{align}
+A bright spot now increases the drift of its right neighbor and decreases that of its left neighbor relative to pure relaxation. The field can transmit a fluctuation preferentially to the right even though no single image favors right over left. With the forward Fourier convention $e^{-ik\cdot r}$ each complex coefficient has phase velocity $-\omega\sin k_x$. The real cosine and sine amplitudes turn at signed frequency $\omega\sin k_x$. Different wavelengths generally turn at different rates.
+
+\subsection{Why the stationary distribution remains unchanged}
+
+For a Gaussian initial state, linear evolution preserves Gaussianity. The mean remains zero. The covariance stays equal to $C_b$ precisely when
+\begin{equation}
+ B C_b+C_b B^\top+2I=0 .
+ \label{eq:balanceIII}
+\end{equation}
+Our difference operator satisfies $S^\top=-S$ and commutes with $C_b$ because both are translation invariant on the periodic lattice. Its two contributions to Eq.~\eqref{eq:balanceIII} therefore cancel.
+
+More generally, we may replace $S$ by any real matrix $F$ satisfying
+\begin{equation}
+ B_\omega=-Q_b+\omega F,\qquad F C_b+C_b F^\top=0 .
+ \label{eq:fcIII}
+\end{equation}
+In fact, Eq.~\eqref{eq:balanceIII} implies that every admissible extra drift has this form, since $(B+Q_b)C_b$ must be antisymmetric~\cite{gl,duncan}. The symmetric part of $C_b^{-1/2}B_\omega C_b^{1/2}$ is $-Q_b<0$, so the dynamics remains stable at every finite drive.
+
+The resulting current $J_\omega(x)=\omega Fx\,p_b(x)$ has zero divergence. Probability enters each small region of configuration space as quickly as it leaves. Detailed balance requires the stronger condition $J_\omega=0$. The arrows in Fig.~\ref{fig:currents} represent this net flow across an ensemble. Individual noisy paths cross the circles freely.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.95\textwidth]{Figure5.pdf}
+\caption{\textbf{Identical spatial statistics, different temporal organization.}
+(a,b) Independent snapshots on a $64\times64$ lattice at $b=0.996$, with $\omega=0$ and $1$, respectively, on the same color scale from $-4$ to $4$.
+(c--e) Intensity histograms, horizontal correlations normalized by $V_b$, and horizontal cuts through the power spectrum. Symbols from 512 independent fields per model are shown at alternating bins for clarity. Both models have the same theoretical curves.
+(f) Common theoretical log power, with the largest values in yellow at the center.
+(g) Directional correlation from 512 independent pairs at each lag. Lines give Eq.~\eqref{eq:directionIII}. Pointwise error bars of 1.96 standard errors are smaller than the symbols. Initial fields are reused across lags.
+(h) Exact entropy production rates per site computed from the specified drifts. These rates require dynamical information.}
+\label{fig:compareIII}
+\end{figure*}
+
+\subsection{What static information cannot reveal}
+
+For the stationary diffusion with unit diffusion matrix the relative entropy rate between forward and reversed paths is~\cite{maes,dc}
+\begin{equation}
+ \sigma=\int\frac{\|J_\omega(x)\|^2}{p_b(x)}\,d^Nx
+ =\omega^2\operatorname{tr}(F C_b F^\top).
+ \label{eq:rateIII}
+\end{equation}
+Under local detailed balance with a single thermal bath and the drive held fixed, this is the total entropy production rate in units of $k_{\rm B}$~\cite{seifert}. For a phenomenological field model we use its statistical meaning as directional evidence per unit time.
+
+Since $C_b$ is positive definite, any fixed $F\ne0$ allows \emph{every rate from zero to arbitrarily large values at exactly the same stationary law}. This statement allows arbitrarily strong driving. Even the diffusion strength and the time unit remain fixed. In Fig.~\ref{fig:currents}, $\sigma=2\omega^2$, so doubling the current quadruples the rate.
+
+Return now to the two photographs. If a pixel is bright in the first, is its right or left neighbor more likely to be bright in the second? Compare the two through
+\begin{equation}
+ \mathcal A(h)=\frac{\mathbb E[(SX_t)^\top X_{t+h}]}{NV_b}.
+\end{equation}
+This is half the difference between the rightward and leftward lagged correlations. Exchanging the images changes its sign because $S^\top=-S$~\cite{ohga}. The propagator $e^{B_\omega h}$ and Eq.~\eqref{eq:power} give, for $F=S$,
+\begin{equation}
+ \mathcal A(h)=\frac{1}{NV_b}\sum_k
+ \frac{e^{-q_b(k)h}\sin k_x\,\sin(\omega h\sin k_x)}{q_b(k)} .
+ \label{eq:directionIII}
+\end{equation}
+The initial slope has a direct physical interpretation in this model,
+\begin{equation}
+ \frac{\sigma}{N}
+ =\frac{\omega^2}{N}\sum_k\frac{\sin^2 k_x}{q_b(k)}
+ =\omega V_b\,\mathcal A'(0^+) .
+ \label{eq:slopeIII}
+\end{equation}
+Reversing the drive reverses the slope while leaving the rate unchanged.
+
+At $h=1$, Fig.~\ref{fig:compareIII}(g) gives $-0.00011\pm0.00028$ for the reversible field and $0.13244\pm0.00034$ for the driven field (one standard error). We sampled the exact Gaussian transition, with Fourier multiplier $\exp[-(q_b(k)+i\omega\sin k_x)h]$ and innovation power $(1-e^{-2q_b(k)h})/q_b(k)$. The corresponding exact rates per site are zero and $0.60512$. A nonzero population asymmetry rules out reversibility. A zero at one lag alone cannot establish it.
+
+\subsection{The limits of equilibrium information geometry}
+
+The Fisher metric of the spatial family measures how distinguishable images become as their distribution changes~\cite{lev1,lev2}. Along the circulation parameter, $\partial_\omega\log p_b(x)=0$ for every image. Thus the Fisher information about $\omega$ is zero even for an arbitrary number of independent photographs. This statement concerns one-time data. A scalar record may identify the magnitude of the drive through its autocovariance even though it cannot identify its sign. Including $\omega$ as a coordinate of the static model gives a degenerate metric. No curvature computed solely from the common spatial family can separate these dynamics.
+
+The path laws tell a different story. Let $\mathbb P_\omega^T$ denote the stationary movie of duration $T$. The drift change formula for diffusions~\cite{karatzas,pantazis} gives
+\begin{equation}
+ D_{\rm KL}(\mathbb P_\omega^T\Vert\mathbb P_{\omega'}^T)
+ =\frac{T}{4}(\omega-\omega')^2
+ \operatorname{tr}(F C_b F^\top).
+\end{equation}
+Indeed the mean squared drift difference is constant in time by stationarity. The factor $1/4$ comes from the noise covariance $2I\,dt$. The finite-time change of measure follows by localization since both linear diffusions are nonexplosive. Taking the second derivative in $\omega'$ at $\omega$ and dividing by $T$ yields the path Fisher information rate. Time reversal flips the current, corresponding to $\omega'=-\omega$. Consequently,
+\begin{equation}
+ \boxed{\mathcal I_{\rm state}=0,\qquad
+ \mathcal I_{\rm path}=\tfrac12\operatorname{tr}(F C_b F^\top),
+ \quad \sigma=2\omega^2\mathcal I_{\rm path}.}
+ \label{eq:infoIII}
+\end{equation}
+
+There is a further surprise. A movie of any \emph{single} pixel, however long, is reversible in this model. Its stationary scalar Gaussian law is fixed by an even autocovariance, which survives reversal of all observation times. Two neighboring pixels can instead reveal which one tends to brighten first. Where, in the joint statistics of two frames, does this distinction reside?

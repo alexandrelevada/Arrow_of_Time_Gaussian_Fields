@@ -1,0 +1,185 @@
+\documentclass[aps,physrev,reprint,onecolumn,notitlepage,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\begin{document}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\title{Supplemental Material for Detecting the Arrow of Time in Gaussian Random Fields Near Criticality}
+\author{Alexandre L. M. Levada}
+\noaffiliation
+\maketitle
+\section{What changes outside the critical window?}
+Consider the local drive, fixed $h>0$, $\omega\ne0$, $N=L^2$, and complete disks $K_R$ with $R=L^\alpha/\sqrt{\pi}$, $0<\alpha<1$. Count real coordinates. Put $V_L=\sum_{K_R}v_k$ using Eq.~(46). Under forward playback the squared conditional separation is $Z_L=\sum v_k g_k^2$ for independent standard normals. Optimal accuracy is $\mathbb E\Phi(\sqrt{Z_L}/2)$ including ties.
+
+If $V_L\to0$, Markov's inequality gives $Z_L\to0$ in probability. If $V_L\to\infty$, the error integrand in Eq.~(47) is at most $(1+V_L/4)^{-1/2}$ since $\prod(1+x_i)\ge1+\sum x_i$ for nonnegative factors $x_i$. Conversely a bounded subsequence of $V_L$ gives a positive lower bound on error by restricting the integral to $[\pi/4,\pi/2]$ and using $\log(1+x)\le x$. Hence perfect asymptotic classification is equivalent to divergence of $V_L$ in this model. The criterion concerns the absolute pair divergence $V_L/2$.
+
+At fixed $m=1-b>0$,
+\[
+v_k=\frac{4\omega^2h^2}{e^{2mh}-1}\,k_x^2(1+O(|k|^2))
+\]
+uniformly on the shrinking disk, with zero on its vertical diameter. Unit-square comparison gives $\sum_{|n|\le R} n_x^2=\pi R^4/4+O(R^3)$ by integrating in polar coordinates and bounding the boundary layer. Multiplication by $(2\pi/L)^2$ gives $\sum k_x^2\sim\pi L^{4\alpha-2}$. Thus $p_*\to1/2$ below $\alpha=1/2$ and $p_*\to1$ above. At equality $\max v_k\to0$ and $\mathrm{Var}(Z_L)=2\sum v_k^2\le2V_L\max v_k\to0$. The limiting accuracy is
+\[
+\Phi\!\left(|\omega|h\sqrt{\pi/(e^{2mh}-1)}\right).
+\]
+For $\omega=0.03$, $h=3$, it is 0.51456 at $b=0.5$ and 0.84697 at $b=0.996$. At fixed mass the disk carries $O(L^{4\alpha-4})$ of total continuous dissipation for any $\alpha<1$.
+
+\begin{figure}[ht]
+\includegraphics[width=\linewidth]{FigureS1.pdf}
+\caption{Long-wave classification at fixed lag. The critical sequence $1-b=16/L^2$ is compared with two fixed couplings. Equal cutoffs are used within each panel. Points come from quadrature. Values visually at unity need not be exactly one.}
+\end{figure}
+
+At $m=\kappa/L^2$ with fixed $\kappa>0$, $v_k$ stays bounded below on a fixed angular sector of the outer half of the disk, so $V_L$ grows as $R^2$ and $p_*\to1$ for every $\alpha>0$. Thus the contrast is a shift of the threshold for low-pass observation. Selecting arbitrary wave vectors in the bulk or holding a finite number of modes fixed leads to different experiments. The fixed-mass expansion is not uniform as $m$ goes to zero.
+
+\section{A fixed accuracy and a vanishing error}
+An observation consists of a complete Fourier disk in each of two frames. The budget counts real coordinates per frame, including the mean. Write $M=\pi R^2+O(R+1)$. For $0<m_L=1-b\le1$ and $R=o(L)$, the small-wave-vector expansion gives
+\[
+ v_k\asymp \frac{k_x^2}{m_L+|k|^2}.
+\]
+Indeed, $q_b=m_L+(3b/8)|k|^2+O(b|k|^4)$ is uniformly comparable to $m_L+|k|^2$ by separating $b\ge1/2$ from $b<1/2$. At fixed $h>0$, the denominator in $v_k$ is comparable to $q_b$, and its numerator to $k_x^2$ for fixed nonzero drive. The comparison vanishes on both sides at $k_x=0$. The largest possible order per coordinate is $R^2/(L^2m_L+R^2)$, attained up to constants on $R/2<|n|\le R$, $|n_x|\ge |n|/2$. Unit-cell comparison gives order $R^2$ points in this sector for growing $R$. Consequently
+\[
+ V_L\asymp M^2/(Nm_L+M),\qquad
+ V_L\to\infty\ \Longleftrightarrow\ M/\sqrt{1+Nm_L}\to\infty .
+\]
+This also explains the crossover for intermediate mass. For $m_L\asymp L^{-\gamma}$, $0\le\gamma<2$, the transition occurs at $M\asymp L^{1-\gamma/2}$. Below this scale $V_L\to0$ if the ratio to the scale tends to zero. At this scale the accuracy stays away from both endpoints by the integral bounds above.
+
+At fixed $m$ and $M/\sqrt N\to a>0$, the disk moment calculation gives $\sum k_x^2\to\pi a^2$. The concentration argument of Sec.~I gives
+\[
+ p_*\to \Phi\!\left(a|\omega|h\sqrt{\pi/(e^{2mh}-1)}\right).
+\]
+For a target $p$, choose two constants $a$ bracketing the unique inverse of this expression. Complete disks can realize either asymptotic ratio since a shell adds at most $O(R+1)$ points, by enclosing its unit cells in an annulus of bounded width. Observing extra planes cannot worsen a Bayes decision. Taking the two constants arbitrarily close proves the claimed limit for $M_p/\sqrt N$.
+
+For $m_L=\kappa/L^2$, the weights at each fixed lattice index converge to
+\[
+ v_n^\infty=\frac{2h\omega^2(2\pi n_x)^2}{\kappa+(3/8)(2\pi)^2|n|^2}.
+\]
+Bounded convergence applies to the conditional accuracy for every finite disk. Its limit is strictly below one. Yet the sum of limiting weights grows as $R^2$ by the sector argument. Choose a finite disk with limiting accuracy strictly above $p$, then take $L$ large. This proves boundedness of $M_p$. A target equal to a shell's limiting accuracy need not be reached on that shell at finite $L$. For $\kappa=16$, $h=3$, $\omega=0.03$, the limiting accuracies for 933 and 941 coordinates are 0.899941 and 0.900918. The strict inequalities imply eventual selection of the latter disk at $p=0.90$. The numerical search bisects occupied squared radii and verifies both adjacent disks by the two integrals. These are deterministic calculations with known parameters.
+
+\section{Dependence on dimension and on the drive}
+Suppose $N=L^d$ and independent isotropic Gaussian Fourier planes rotate at signed odd frequencies $\nu_k$ and relax at positive rates $q_L(k)$. Let $q_L(k)\asymp m_L+|k|^z$ with $z>0$, and $|\nu_k|\le C|k|^p$ with $p>0$, where $p$ here denotes a frequency exponent. Assume the matching lower bound on an open angular sector of positive measure, uniformly at small nonzero wave numbers. Keep $h$ fixed. Then $4\sin^2(\nu_k h)/(e^{2q_L(k)h}-1)$ is bounded above by a constant times $|k|^{2p}/(m_L+|k|^z)$ and below by a positive multiple on the sector for bounded mass. A ball of integer radius $R$ contains $M\asymp R^d$ real coordinates. Its outer half in the sector contains order $M$ points as $R\to\infty$.
+
+At fixed positive mass put $s=2p$. In the critical window $m_L\asymp L^{-z}$ put $s=2p-z$. For $s\ge0$ the outer-sector lower bound and whole-ball upper bound give $V_L\asymp M(M/N)^{s/d}$ for growing subextensive balls. For $s>0$ this yields
+\[
+ \alpha_c=\frac{s}{d+s}.
+\]
+For $M\asymp N^\alpha$ accuracy tends to chance below the threshold and to one above it. At equality it stays strictly between these extremes, with a limit only under additional regularity. For $s=0$ every growing ball suffices for consistency, but bounded balls do not. For $s<0$ even a fixed conjugate pair in the sector suffices since its weight grows as $L^{-s}$. The last two cases both have exponent zero and different behavior at bounded budget. These conclusions require the indicated plane structure and angular bounds. They do not cover a fixed nonzero rotation frequency at resonance, observation noise, or a lag that varies with system size.
+
+\section{Independent error calculation and repeated training}
+In a positive-frequency real plane, let $X=(a,b)/\sqrt{q}$ and take the second coordinate vector to be $Y=e^{-qh}R_\theta X+\sqrt{(1-e^{-2qh})/q}\,(c,d)$, with independent standard normal inputs. The oriented determinant is
+\[
+ [e^{-qh}\sin\theta\,(a^2+b^2)+\sqrt{1-e^{-2qh}}\,(ad-bc)]/q .
+\]
+Its sine transforms at offsets 1 through 7 reproduce the pooled features up to a common scale. DC and Nyquist columns have zero weight. A random sign reverses all areas together. At a half turn the determinant law coincides with the zero-angle law. This simulation uses no FFT or image reconstruction and tests directional features only.
+
+For an independent inversion of the forward score distribution, condition on $Z_L$ and integrate the Gaussian characteristic function. The result is $\phi(t)=\prod_k(1+v_k(t^2-it))^{-1/2}$ with the branch continuous at zero. For a nondegenerate score,
+\[
+ p_*=\tfrac12+\frac1\pi\int_0^\infty\mathrm{Im}\,\phi(t)\,\frac{dt}{t}.
+\]
+At a tie with probability one we use $1/2$. The implementation agrees with Eq.~(47) to absolute tolerance $10^{-8}$ at all eight test conditions. This tests the integral given the weights. Dense matrix checks of the weights and scores are separate. Pairing conjugates in Eq.~(47) gives factors $(1+v_k/(4\sin^2\theta))^{-1}$, the same mathematical averaging as independent exponential branch powers in coherent detection (Simon and Alouini, 1998).
+
+\begin{table}[ht]
+\caption{Accuracy in percent. Twenty fresh training and test splits per condition. The last column gives the pointwise 95\% Student half-width for the mean seven-offset accuracy in percentage points.}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrr}
+Drive & $h$ & One offset & Seven & Bayes & Half-width\\
+\hline
+Local & 1 & 99.98 & 99.93 & 99.97 & 0.02\\
+Local & 8 & 71.33 & 86.78 & 87.88 & 0.23\\
+Local & 12 & 51.64 & 55.52 & 56.56 & 0.31\\
+Uniform & 3.92 & 55.37 & 56.37 & 56.90 & 0.50\\
+Uniform & 4 & 49.67 & 50.01 & 50.00 & 0.31\\
+Uniform & 4.08 & 54.87 & 55.99 & 56.66 & 0.41\\
+Uniform & 6 & 88.35 & 94.68 & 95.42 & 0.17\\
+Zero & 1 & 49.83 & 50.09 & 50.00 & 0.34
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The lattice has $L=16,b=0.996$ and drives $\omega=0.65$ or $\Omega=\pi/4$. Each repeat has 2048 training and 4096 test examples with independent fair labels. The models share examples within each repeat. Scale by training standard deviations only, without centering. Logistic regression uses no intercept, L2 penalty, inverse regularization 1 and a maximum of 2000 iterations. The intervals apply to repeat means, using 19 degrees of freedom. They are exploratory, with no multiplicity correction. The eight conditions were selected after inspection of the main study. These are simulation checks, not independent laboratory observations. Files independent.py and control.py reproduce these results.
+\section{Learning a common drift from one labeled pair}
+Write $u_k=(\sin k_x,\sin k_y)^\top$, $\nu_k=w^\top u_k$ with fixed $0<\|w\|<\infty$, $q=q_b(k)$, $a=e^{-hq}$ and $\theta=h\nu_k$. Work with clean independent stationary pairs and a complete shrinking low-pass disk in two dimensions. Use real orthonormal planes, each once. Given the first vector $X$, the forward second vector has law $a\,{\rm Rot}(\theta)X+\sqrt{(1-a^2)/q}\,G$ with independent standard Gaussian $G$. Reversal changes the sign of the angle. Subtracting the two Gaussian log densities yields the coefficient $2qa\sin\theta/(1-a^2)$ of the determinant. With label $D=\pm1$,
+\[
+ D A_k\ \stackrel{\rm law}{=}\ q^{-1}
+ \left(a\sin\theta\, B+\sqrt{(1-a^2)B}\,Z\right),
+ \qquad B\sim\chi^2_2,\quad Z\sim{\cal N}(0,1)
+\]
+independently within this representation and across planes. Label alignment eliminates the shared sign. Thus the mean is $2a\sin\theta/q$ and the variance is $[4a^2\sin^2\theta+2(1-a^2)]/q^2$.
+
+Let $H=\sum_{\rm planes}\|u_k\|^2/q$ and $U=\sum_{\rm planes}u_k A_k$. The disk and $q$ are invariant under reflections and exchange of axes. Consequently $\sum a u_k u_k^\top/q=(I/2)\sum a\|u_k\|^2/q$. Taylor expansion gives
+\[
+ \mathbb E[DU]=h w\sum a\|u_k\|^2/q+O(H\max_k\|u_k\|^2),
+ \qquad {\rm tr}\,{\rm Cov}(DU)=O(H).
+\]
+The variance bound uses $\|u_k\|^2=O(q)$ and $1-a^2\le2hq$. With fixed lag and bounded rates, $a$ is bounded away from zero. The mean has norm comparable to $H$ and points asymptotically along $w$. Also $V_L\asymp H$ by the same symmetry and small-angle comparison. Two independent label-aligned vectors lie at distance at most one third of the mean norm from their common mean with probability $1-O(1/H)$ by Chebyshev's inequality. Their dot product is then positive. It follows that
+\[
+ \widehat D_2={\rm sign}\{D_1 U_1^\top U_2\},
+ \qquad \Pr(\widehat D_2\ne D_2)=O(1/V_L)\quad(V_L\to\infty).
+\]
+Break ties fairly. Conversely, if $V_L$ fails to diverge, even an oracle knowing $w$ cannot have vanishing error along the entire sequence. An independent training pair gives that oracle no information about the independent test label. This proves that one labeled pair attains the same consistency threshold as the oracle, without implying equal finite-size error or an optimal error exponent. The result assumes the specified spatial symmetry, drive family, shared drift, and growing independent spatial sample.
+
+For each of 8192 independent trials per condition we drew a uniform angle for $w$ of norm 0.03, and generated two independent aligned vectors sharing this drift at $h=3$. This is equivalent to randomizing both labels then multiplying the decisions by the true label. We simulated only the retained Gaussian planes. With $L=4R^3$ we have $M\asymp N^{1/3}$. At $R=32$ ($M=3209$) the critical and fixed-mass success rates were $96.94\%$ and $49.69\%$ (95\% Wilson intervals $[96.54,97.29]$ and $[48.61,50.78]$ in percent). At $R=64$ the critical run made no errors in 8192 trials. Its lower confidence limit was $99.95\%$. This finite experiment does not establish zero error.
+
+\subsection{Uniform bounds and the role of the label}
+Assume $0\le b_L<1$, fixed $h>0$, $0<w_-\le\|w\|\le w_+<\infty$, independent fair labels, and independent stationary pairs conditional on the common drift. We use one representative from each nontrivial conjugate pair, with a consistent orientation for the sine coordinate. A simultaneous sign change of $u_k$ and $A_k$ leaves the statistic unchanged. The zero mode has zero weight. Other self-conjugate modes are eventually outside the disk. Diagonalization of the real translation-invariant Gaussian transition gives independent real planes with isotropic noise; the two complex conjugates are never taken as independent draws. With random drift, independence across planes is conditional on that drift. Uniform bounds allow averaging over its direction afterwards.
+
+Write $H$ as above and $V_L=2\sum_{\rm planes}v_k$. The original symbol satisfies $0<q\le Q=2$ and $\|u_k\|^2\le Bq$ with $B=8$. Indeed $q\ge [(1-\cos k_x)+(1-\cos k_y)]/4$ by interpolation between $b=0,1$. Put $a_0=e^{-hQ}$. Eventually $h w_+\max_k\|u_k\|\le\pi/2$ uniformly on the disk. From $|\sin t|\ge2|t|/\pi$ there, symmetry, and $2hq\le e^{2hq}-1\le 2hq e^{2hQ}$,
+\[
+ \frac{8h a_0^2}{\pi^2}\|w\|^2H\le V_L\le 2h\|w\|^2H,\quad
+ \|\mu\|\ge cH,\quad
+ {\rm tr}\,{\rm Cov}(DU)\le KH ,
+\]
+where $\mu=\mathbb E[DU\mid w]$, $c=2ha_0 w_-/\pi$ and $K=4h+4h^2w_+^2 B$. The mean bound follows by taking its projection onto $w/\|w\|$. The Taylor remainder in the preceding subsection is at most $h^3w_+^3 H\max_k\|u_k\|^2/3$. Chebyshev and a union bound give $P_e\le18K/(c^2H)$. This is an upper bound on the risk averaged over training and test draws.
+
+An exponential bound follows from Gaussian quadratic-form concentration (Rudelson and Vershynin, 2013, doi:10.1214/ECP.v18-2865). In each component, after alignment the summand has the law of
+\[
+ (u_{k,j}/q)\big[a\sin\theta\,(G_1^2+G_2^2)+\sqrt{1-a^2}\,(G_1G_4-G_2G_3)\big]
+\]
+with four independent standard normals per plane. Its symmetric matrix has norm at most $h w_+B+\sqrt{2hB}/2$. The squared Frobenius norm of the block sum is at most $KH/2$ since twice that norm squared equals the variance. Applying the Hanson--Wright inequality at $cH/(3\sqrt2)$ to each component of both vectors gives $P_e\le8e^{-c' H}$ for some $c'>0$. The oracle error is at least $e^{-V_L/4}/4$ by restricting the error integral to $[\pi/4,\pi/2]$. These estimates bound the order of the log error and do not equate its leading constants.
+
+Why is one label useful? Without any orientation reference, the unlabeled experiment is invariant under $(w,D_i)\mapsto(-w,-D_i)$ for every pair simultaneously. With fair independent labels and a sign-symmetric prior on $w$, any absolute playback decision then has accuracy $1/2$, even given extra unlabeled pairs. Equivalently the two risks at opposite drifts sum to one for an unlabeled rule. The labeled pair resolves this sign ambiguity under the stated asymptotic conditions. A known drift sign or external orientation reference changes this decision problem.
+
+\subsection{Stability and failure of transfer}
+Keep the independent isotropic planes and replace $\nu_k$ by $w^\top u_k+\delta_k$ for both draws, with odd $\delta_k$ satisfying $|\delta_k|\le\epsilon\|w\|\|u_k\|$. The mean changes in norm by at most $2h\epsilon\|w\|H$ by Lipschitz continuity of sine. Thus $\epsilon<a_0/\pi$ is a conservative sufficient condition uniformly in $L$. Replace $c$ by $2h w_-(a_0/\pi-\epsilon)$ and $w_+$ by $(1+\epsilon)w_+$ in the variance and matrix bounds. The weighted norm of the perturbed frequency is at least $(1/\sqrt{2}-\epsilon)\|w\|\sqrt H$ by the reverse triangle inequality with weights $1/q$. Hence $V_L\asymp H$ still holds for the perturbed experiment. Uniform $o(\|u_k\|)$ corrections on the shrinking disk qualify. A small absolute frequency error alone need not be small relative to the vanishing local drive.
+
+For distinct unperturbed training and test drifts in the same annulus, the normalized aligned vectors converge in probability to their respective unit directions if $H\to\infty$. A cosine bounded away from zero on the positive side gives consistency. A negative cosine bounded away from zero gives error tending to one for the unchanged rule. Independent uniformly drawn directions give exactly chance by sign symmetry. No result here presumes that unknown nonlinear interactions preserve independent planes.
+
+\subsection{Independent implementation check}
+At $R=32$, $L=131072$, $M=3209$, $h=3$, and speed 0.03, a separate Cartesian simulation drew both vectors in each plane and explicitly swapped the two frames according to independent labels. Each row uses 4096 new trials with random training direction. Only retained planes were generated. The cubic test uses $\nu_k=(w^\top u_k)(1+0.5\|u_k\|^2)$, a small correction at this radius. The rotation test changes only the test drift. Intervals are pointwise Wilson intervals.
+\begin{center}
+\begin{tabular}{lrr}
+Condition & Correct (\%) & 95\% interval (\%)\\ \hline
+Critical, shared &97.44&96.91--97.88\\
+Critical, cubic &97.31&96.77--97.77\\
+Fixed mass 0.004, shared &51.44&49.91--52.97\\
+Critical, independent &48.61&47.08--50.14\\
+Critical, opposite &3.00&2.52--3.57\\
+Critical, rotated $30^\circ$ &94.12&93.35--94.80
+\end{tabular}
+\end{center}
+For twelve single-plane parameter combinations we also formed the four-dimensional Gaussian covariance by matrix exponentiation. Trace formulas for the mean and variance of the determinant and the forward/reverse relative entropy agreed with the analytic expressions to within $3\times10^{-11}$ after division by one plus the absolute analytic value. The script is \texttt{audit\_pair.py}.
+
+\section{Training, observation noise and band selection}
+We used $h=3$, $w=(0.03,0)$ and masses $16/L^2$ and $0.004$. For the main four-panel comparison we counted 470 planes and the uninformative mean. The disk has squared integer radius 296. At $L=8192$, each of 40 independent repeats had a fresh nested training sequence (8, 32, 128, 512, 2048 pairs) and 4096 independent test pairs. The label was fair. We generated determinants directly as above. Both logistic models used training-only standard deviations without centering, no intercept, and L2 regularization with inverse strength 1. For a single-class training sample we mirrored the signed examples to supply both classes. The feature sets share the split. Paired 95\% Student intervals use repeat differences and 39 degrees of freedom. At 32 pairs the critical gain was $24.10\pm0.67$ percentage points. At fixed mass the pooled accuracy was $52.20\%$ versus a $54.65\%$ oracle.
+
+In 20 additional repeats we generated both Cartesian components explicitly. For 32 training pairs the pooled accuracies were $89.29\%$ (horizontal), $89.39\%$ (oblique unit direction $(0.6,-0.8)$), and $49.88\%$ (zero drive). For the horizontal drive at 2048 pairs the free model reached $88.37\%$ at inverse penalty $10^{-4}$ versus $82.66\%$ at 1. These are exploratory sensitivity checks, not test-set hyperparameter selection for the primary comparison.
+
+Independent Gaussian readout errors of variance $\eta_k$ per real coordinate and frame change the marginal variance to $1/q+\eta_k$ while preserving cross-covariance. Standardization replaces $a$ by $a/(1+q\eta_k)$ in the two-frame experiment, giving
+\[
+ v_k^{\rm noisy}=\frac{4\sin^2(h\nu_k)}{e^{2hq}(1+q\eta_k)^2-1}.
+\]
+For fixed $\eta_k=\eta$, the low-frequency ratio to the clean weight tends to $h/(h+\eta)$ as $q\to0$ on active modes. Thus any fixed target below one still needs only bounded budget in the critical window. For $\eta_k=\rho/q$ with fixed $\rho>0$ the denominator tends to $(1+\rho)^2-1$. The low-pass sum is now comparable to $M^2/N$. This colored noise model represents constant relative uncertainty. Unit-normalized Fourier coordinates of independent equal-variance pixel noise instead have fixed absolute variance. We searched complete disks to radius 100. An unachieved target is censored at 31417 coordinates. At $L=32768$, variances 0, 3 and 9 require 941, 1853 and 3681 coordinates for 90\%.
+
+For band selection, choose the disk, the 470 planes nearest to integer squared radius $(L/8)^2$ by absolute squared-radius difference (seeded random tie breaking), or the 470 largest exact weights. At $L=2048$ the critical disk, ring and oracle sets carry $0.0480\%$, $0.0447\%$ and $0.0966\%$ of continuous dissipation. Their accuracies are $90.07\%$, $80.67\%$ and $96.50\%$. The fixed-mass ring achieves $80.37\%$. Oracle selection is optimal among equally costly complete planes by coordinatewise monotonicity, with no claim about arbitrary sensors.
+
+\section{Numerical checks of the exponents}
+We used $r=(4\sum_j\sin^2(k_j/2))^{1/2}$, $q=m+r^z$, $\nu=\sin k_x\,r^{p-1}$, $h=1/2$, and $m=1$ or $16/L^z$ for $d=1,2,3$ and $(z,p)=(2,1),(2,2),(3,1),(4,2)$. Use radii $R=8,16,32,64$ and $L$ nearest to $256R^\beta$. Only retained modes are needed. For $s>0$ take $\beta=1+d/s$ and offsets $\pm0.2$. Otherwise take $\beta=2$. We fit $\log V_L$ against $\log L$ on the last three radii. For $s\ge0$ the predicted slope is $(d+s)/\beta-s$. All 30 off-threshold positive-$s$ slopes have the predicted sign. The 15 boundary slopes have maximum absolute deviation 0.065 from zero. At $s=0$ slopes range from 0.500 to 1.503 across dimensions, close to $d/2$. These deterministic sequences test prescribed thresholds and do not independently estimate universal exponents.
+
+For $s=-1$, summing over shells gives $V_L\asymp L\log R$ in one dimension and $V_L\asymp LR^{d-1}$ in higher dimensions. The slopes 1.124, 1.513 and 2.002 include the logarithmic correction in the first case. These three sequences are excluded from the pure-power comparison plot. There are 54 sequences in total. Only the dispersion assumptions are shared across the generalized examples and the original lattice.
+\section{Continuous scalar spectra and sampled angular aliases}
+For one unit-diffusion plane of decay $\lambda>0$ and angular frequency $\nu$, either scalar coordinate has covariance $\lambda^{-1}e^{-\lambda|t|}\cos(\nu t)$. Its continuous two-sided spectrum is
+\[
+ S(\xi)=\frac{1}{\lambda^2+(\xi-\nu)^2}+
+ \frac{1}{\lambda^2+(\xi+\nu)^2}
+ =\frac{2(\xi^2+Q)}{(Q-\xi^2)^2+4\lambda^2\xi^2},\qquad Q=\lambda^2+\nu^2 .
+\]
+In the notation of Rodgers, Theorem 3.1 (doi:10.5281/zenodo.22434924), this is $a=2\lambda$, $q=r=Q$, $D_0=1$. His minimum over stable finite-dimensional Ornstein--Uhlenbeck sources with positive definite diffusion and instantaneous linear readout is $[(q+r)^2-a^2r]_+/(ar)=2\nu^2/\lambda$, precisely the entire plane rate for ordinary reversal. This is a direct specialization of prior work. At $\nu=0$ the scalar law has a reversible realization. One must not sum such marginal minima over arbitrary dependent hidden realizations.
+
+Sampling only at multiples of $h$ removes the continuous spectrum from the data. At an odd half turn the full plane transition fixes the sign and modulus of its scalar attenuation but permits all odd multiples of $\pi/h$ for the angular frequency. Minimizing their squared frequency gives the main-text bound within the fixed field family. This does not solve the general hidden-source embedding problem. In particular the scalar two-lag defect $C(h)^2/C(0)-C(2h)$ actually vanishes at this resonance. The negative first-lag covariance instead contradicts the existence of a reversible continuous-time Markov half-step with ordinary parity.
+\end{document}

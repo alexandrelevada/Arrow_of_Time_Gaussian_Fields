@@ -1,0 +1,92 @@
+\section{Learning the direction of time}
+\label{sec:learning}
+
+\emph{Which relationships between pixels should we keep when the camera cannot report them all?} Consider the two rows of Fig.~\ref{fig:teach}. We know which row runs forward because we recorded the movie. A viewer has access only to the pictures. What would an ideal viewer look for, and how closely can a machine trained on examples reproduce that decision?
+
+\subsection{The arrow of time as a binary classification problem}
+
+We record a stationary pair separated by $h$, toss a fair coin, and either keep or reverse its order. Let $x,y$ denote the frames as presented. Write $p_h(x,y)$ for their density under forward playback. The two hypotheses have equal prior probabilities, so the log odds in favor of forward playback are~\cite{decision,seif}
+\begin{equation}
+ \boxed{\Lambda_h(x,y)=\log\frac{p_h(x,y)}{p_h(y,x)}.}
+ \label{eq:oddsV}
+\end{equation}
+Choose forward for positive scores, backward for negative scores, and toss a coin for a tie. This minimizes the probability of error. A score of $\log 3$, for example, gives forward playback a posterior probability of $3/4$. A negative score can occur even during a forward experiment.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.97\textwidth]{Figure8.pdf}
+\caption{\textbf{Teaching a machine to recognize the arrow of time.}
+The same two frames appear in both orders. The bars give the seven spatially averaged signed areas of Eq.~\eqref{eq:featuresV}. Reversal changes every sign, including that of the fitted logistic score. The top row is the actual forward realization ($h=8$). Both the learned rule and the ideal observer (log odds $-0.99$) favor the wrong orientation. The two rows illustrate one trial and are never counted as independent observations.}
+\label{fig:teach}
+\end{figure*}
+
+\subsection{The optimal direction-of-time classifier}
+
+For the driven field of Eq.~\eqref{eq:asymdrift}, the second frame has the form $y=A x+\epsilon$, with $A=e^{B_\omega h}$ and independent Gaussian noise of covariance $W=C_b-A C_b A^\top$. Under reversed playback the conditional mean becomes $A^\top x$ and the noise covariance stays the same. Indeed $A,A^\top,C_b$ are diagonal in a common Fourier basis. Thus the two predictions have equal squared length in the metric $W^{-1}$. Expanding the two Gaussian log densities cancels both squared lengths and the common term in $y$. What remains is
+\begin{align}
+ \Lambda_h(x,y)&=y^\top W^{-1}(A-A^\top)x \nonumber\\
+ &=\boxed{x^\top M_h y},\qquad
+ M_h=(A^\top-A)W^{-1}.
+ \label{eq:bilinearV}
+\end{align}
+Since $M_h^\top=-M_h$, transposing the frames flips the decision. For row B of Fig.~\ref{fig:movies}, substituting $A=aP$ and $W=(1-a^2)C$ gives $a\,y^\top C^{-1}(P-P^\top)x/(1-a^2)$. A half turn has $P=P^\top$ and gives zero evidence when used as the observed shift.
+
+The qualification about the Fourier basis matters. For a general centered stationary Gaussian pair, let its precision have blocks $U,D,D^\top,V$ in row order. Direct subtraction gives
+\begin{align}
+ \Lambda_h={}&x^\top(D^\top-D)y \nonumber\\
+ &+\tfrac12[y^\top(U-V)y-x^\top(U-V)x].
+\end{align}
+The purely bilinear rule holds exactly when $U=V$. Equal marginal covariances alone do not guarantee this. For a longer, fully observed stationary Markov movie the pair scores add, since the stationary density factors telescope.
+
+\subsection{What does an observer need to learn?}
+
+Each independent entry of $M_h$ multiplies a difference $x_i y_j-x_j y_i$. This is twice the signed area introduced in Sec.~\ref{sec:visibility}. Translation symmetry gives equal weights to pairs with the same displacement. Define
+\begin{equation}
+ f_r(x,y)=\frac{1}{2N}\sum_i
+ (x_i y_{i+r}-x_{i+r}y_i).
+ \label{eq:featuresV}
+\end{equation}
+The optimal score is a weighted sum of these areas. With all distinct offsets up to sign, a linear classifier on $f_r$ can therefore represent the exact log odds. Positive rescaling preserves decisions but changes the calibrated odds.
+
+For intuition, expand $A=I+h B_\omega+O(h^2)$ and $W=2hI+O(h^2)$. Then $M_h=-\omega S+O(h)$, so the leading score is $\omega N f_{e_x}$. At short lags one pooled nearest-neighbor area has a physical justification. At longer lags a fluctuation can travel farther. Figure~\ref{fig:teach} uses just the horizontal offsets $r=j e_x$, $j=1,\ldots,7$. This restricted set need not reproduce the full two-dimensional kernel.
+
+\subsection{Classification accuracy and entropy production}
+
+How often will the ideal observer be right? For equal priors the best accuracy is
+\begin{equation}
+ p_*=\tfrac12(1+\|P_h-P_h^R\|_{\rm TV}),
+\end{equation}
+where total variation is half the integral of the absolute density difference. By contrast, the mean forward score is $D_{\rm KL}(P_h\Vert P_h^R)=h\sigma_h$ for the complete Markov field~\cite{rp12,cover}. A correct sign counts once regardless of confidence. A large log odds contributes proportionally more to the mean evidence.
+
+For our field the optimal accuracy can be calculated without training or sampling. Given a forward first frame $x$, let $d^2=\|W^{-1/2}(A-A^\top)x\|^2$. The score is Gaussian with mean $d^2/2$ and variance $d^2$, so its conditional error is $\Phi(-d/2)$, with $\Phi$ the standard normal distribution function and ties split equally. In a real Fourier basis $d^2$ is a sum of independent squared standard normals weighted by
+\begin{equation}
+ v_k=\frac{4\sin^2(\omega h\sin k_x)}{e^{2q_b(k)h}-1}.\label{eq:weightsV}
+\end{equation}
+Each conjugate pair supplies two real coordinates. Using the Gaussian tail integral~\cite{craigV} and the same averaging method used in multichannel detection~\cite{simon} gives
+\begin{equation}
+ \boxed{p_*=1-\frac1\pi\int_0^{\pi/2}
+ \prod_k\left(1+\frac{v_k}{4\sin^2\theta}\right)^{-1/2}d\theta.}
+ \label{eq:accuracyV}
+\end{equation}
+Indeed the integrand is the expectation of $\exp[-d^2/(8\sin^2\theta)]$. Whereas $h\sigma_h=\tfrac12\sum_k v_k$, accuracy depends on how that sum is distributed among modes.
+
+At fixed finite size, $p_*$ approaches $1/2$ both as $h\to0$ and as $h\to\infty$. In the first case there is too little time for a single pair to accumulate evidence. In the second, the field has forgotten its initial state. This is a fixed two-frame experiment. A faster camera recording for a fixed duration can always discard extra frames to reproduce a nested coarser schedule.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.97\textwidth]{Figure9.pdf}
+\caption{\textbf{How accurately can we recognize the direction of time?}
+(a) The dark curve is the population Bayes accuracy from Eq.~\eqref{eq:accuracyV}. Symbols show held-out accuracy for logistic regression using seven horizontal offsets, the pooled nearest-neighbor area, or the area of one fixed horizontal edge. Lines between symbols guide the eye.
+(b) First-frame controls on a magnified vertical scale. The dashed line is chance. Each marker uses 8192 independent test pairs. The time axis is logarithmic.}
+\label{fig:accuracyV}
+\end{figure*}
+
+\subsection{Learning irreversibility from finite data}
+
+To avoid near-perfect decisions across most of the experiment, we use a smaller periodic lattice ($16\times16$) and a weaker drive ($\omega=0.65$), keeping $b=0.996$. At each of 15 lags we generate independent training and test sets of 2048 and 8192 stationary pairs by the exact transition of Sec.~\ref{sec:dynamics}. Each pair receives one independent fair orientation after splitting. No realization occurs in both sets. We fit separate ridge-regularized logistic regressions at each lag, with no intercept and feature scales estimated on training data alone. Static controls use the first displayed frame, its intensity histogram, or its spatial autocorrelations.
+
+At $h=1$, a single edge achieves $56.3\%$ accuracy, while pooling the same area over the lattice achieves $99.96\%$. At $h=8$, pooling nearest neighbors yields $71.9\%$. The seven-offset rule reaches $87.4\%$, close to the population optimum of $87.9\%$. The ideal accuracy falls to $56.6\%$ at $h=12$ and rises again to $67.5\%$ at $h=16$. The oscillatory factors in $v_k$ allow partial recovery after a minimum.
+
+Each static feature has population accuracy $1/2$ for any fixed classifier under the fair prior. Conditional on the fitted model, the test standard error is at most $0.56$ percentage points. This excludes variation from retraining. In 20 independent repetitions with 4096 test pairs each, the seven-offset accuracy at $h=8$ averaged $86.78\%$ (pointwise 95\% interval for the mean, $86.55$--$87.01\%$). The paired gain over the single pooled offset was $15.45\pm0.36$ percentage points (95\% half-width). See the accompanying Supplemental Material for the protocol and controls. In two independent controls, zero drive and a half-lattice shift with relaxation, all six fitted rules score between $49\%$ and $51\%$. The theoretical log odds vanish identically in both controls.
+
+The experiment suggests a further question. If different patterns contribute different amounts of directional evidence, which spatial scales carry most of the arrow of time?

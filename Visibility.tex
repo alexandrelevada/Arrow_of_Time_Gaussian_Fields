@@ -1,0 +1,126 @@
+\section{Where the arrow of time becomes visible}
+\label{sec:visibility}
+
+\emph{How can an irreversible world emerge from individually reversible observations?}
+Give two observers the brightness records of neighboring pixels in Fig.~\ref{fig:neighbors}(a). Each observer can estimate how long a fluctuation persists. Neither can tell from their own record which way the movie runs. Now let them synchronize their clocks and compare notes. Does a bright pixel on the left predict a bright pixel on the right as well as the right predicts the left?
+
+\subsection{From individual configurations to pairs of observations}
+
+Call the two readings $L_t$ and $R_t$. A simple experiment is to multiply the first reading on the left by the second on the right, then repeat with the roles exchanged. For a separation $h$, half the difference is
+\begin{equation}
+ a_h(t)=\tfrac12(L_t R_{t+h}-R_t L_{t+h}).
+ \label{eq:areaIV}
+\end{equation}
+Swapping the frames reverses its sign. Geometrically, $a_h$ is the signed area of the triangle joining the origin to the two consecutive points in Fig.~\ref{fig:neighbors}(b). A counterclockwise turn contributes positively. A single turn can occur by chance in either direction. What matters is whether the areas cancel on average~\cite{neu,strang}.
+
+For the neighbors in Fig.~\ref{fig:neighbors}, translation invariance gives $\mathbb E a_h=V_b\mathcal A(h)$. Thus the directional correlation of Sec.~\ref{sec:dynamics} has a geometric interpretation that requires only two pixel values in each frame.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.89\textwidth]{Figure6.pdf}
+\caption{\textbf{Reversible pixels, irreversible relationships.}
+(a) Two adjacent pixels along a row of the stationary $64\times64$ field with $b=0.996$ and $\omega=1$. The time step is $0.025$, using exact Gaussian transitions.
+(b) The shaded interval plotted as a trajectory in the plane of the two readings. Color progresses from green to purple. Ellipses are contours of the stationary joint density.
+(c) The exact stationary probability current integrated over all other pixels. The counterclockwise bias is an ensemble property. It need not be apparent in one short record.}
+\label{fig:neighbors}
+\end{figure*}
+
+\subsection{Time-lagged correlations}
+
+To perform the same comparison for every pair of pixels, introduce the lagged covariance of the centered stationary field,
+\begin{equation}
+ C(h)=\mathbb E[X_{t+h}X_t^\top],\qquad C(0)=C_b .
+\end{equation}
+The row labels the later pixel and the column labels the earlier one. Stationarity implies $C(-h)=C(h)^\top$. In particular, every diagonal entry is even in $h$. Any difference between forward and backward playback must therefore enter through correlations between distinct coordinates for a Gaussian field.
+
+Stacking the earlier image above the later one gives the covariance
+\begin{equation}
+ \Sigma_h=
+ \begin{pmatrix}
+ C_b&C(h)^\top\\ C(h)&C_b
+ \end{pmatrix}.
+ \label{eq:pairIV}
+\end{equation}
+Swapping the images leaves the two diagonal blocks untouched and exchanges the other two. For Gaussian observations, these blocks and the stationary mean specify the entire pair distribution.
+
+\subsection{The antisymmetric component of temporal covariance}
+
+The two parts of the lagged covariance respond differently when we reverse playback,
+\begin{equation}
+ C_{\rm sym}(h)=\tfrac12[C(h)+C(h)^\top],
+\end{equation}
+\begin{equation}
+ \boxed{C_{\rm asym}(h)=\tfrac12[C(h)-C(h)^\top]}. 
+ \label{eq:oddIV}
+\end{equation}
+The first part survives unchanged. The second changes sign. In the driven lattice, an entry of $C_{\rm asym}$ with row $R$ and column $L$ is precisely $\mathbb E a_h$.
+
+For any stationary, jointly Gaussian process with all coordinates even under time reversal, we have the following criterion~\cite{tongIV},
+\begin{equation}
+ \boxed{\text{Reversibility}\ \Longleftrightarrow\
+ C_{\rm asym}(h)=0\quad\text{for all }h.}
+ \label{eq:criterionIV}
+\end{equation}
+Here reversibility means equality in law of every finite sequence and its time reflection. Necessity follows by taking two times. For sufficiency, choose any collection $t_1,\ldots,t_m$. The $(i,j)$ block of its covariance is $C(t_i-t_j)$. Reflection replaces it by its transpose. If each block is symmetric, the entire covariance and the mean are preserved. Joint Gaussianity then gives equality in law. No Markov assumption enters this argument. Outside the Gaussian setting higher-order correlations can distinguish sequences with identical covariances.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.85\textwidth]{Figure7.pdf}
+\caption{\textbf{The antisymmetric signature of time.}
+Each map shows displacements from $-10$ to $10$ sites horizontally and vertically about the reference pixel (cross). Rows correspond to increasing time lags in the field of Fig.~\ref{fig:neighbors}. The left column gives the exact correlation with the reference pixel at the earlier time. The middle and right columns give its even and odd parts under spatial inversion. Their sum recovers the left column. Each column uses a fixed scale across lags, with a narrower range for the signed difference. Reversing the movie interchanges red and blue in the last column.}
+\label{fig:mapsIV}
+\end{figure*}
+
+Figure~\ref{fig:mapsIV} makes the criterion visible. Let $r$ be a lattice displacement and write $G_h(r)=C(h)_{i+r,i}/V_b$. From $C(h)=e^{B_\omega h}C_b$ for $h\ge0$ and $F=S$ we obtain
+\begin{equation}
+ G_h(r)=\frac{1}{NV_b}\sum_k
+ \frac{e^{-q_b(k)h}}{q_b(k)}
+ \cos(k\cdot r-\omega h\sin k_x).
+ \label{eq:mapIV}
+\end{equation}
+Translation invariance turns matrix transposition into $r\mapsto-r$. At $h=2$ the correlation one site to the right is $0.489$, compared with $0.267$ to the left. Their average, $0.378$, reports how much the two neighbors remember. Half their difference, $0.111$, reports which side remembers more. At $h=6$ the strongest contrast has moved several sites away.
+
+\subsection{Probability currents and stochastic circulation}
+
+How does an imbalance between two pictures relate to the continuous flow of probability? For the linear diffusion of Eq.~\eqref{eq:fcIII}, define $H=C_{\rm asym}'(0^+)$. Direct differentiation gives
+\begin{align}
+ H&=\tfrac12(B_\omega C_b-C_b B_\omega^\top)
+ =\omega F C_b,\\
+ J_\omega(x)&=H C_b^{-1}x\,p_b(x).
+ \label{eq:currentIV}
+\end{align}
+The symmetric contribution $-I$ to $C'(0^+)$ cancels. With the stationary covariance known, the initial antisymmetric slope therefore specifies the entire current in this model~\cite{gl,strang}.
+
+For Fig.~\ref{fig:neighbors}(c), let $z=(L,R)^\top$ and restrict $H,C_b$ to the corresponding two rows and columns, obtaining $H_2,C_2$. Gaussian conditioning gives $\mathbb E[X\mid z]=C_{b,:,2} C_2^{-1}z$, where $C_{b,:,2}$ collects the two selected columns. Integrating the selected components of the full current over the remaining coordinates thus yields $H_2 C_2^{-1}z\,p_2(z)$, with $p_2$ the marginal density. This calculation does not assume that the two pixels evolve autonomously.
+
+\subsection{Entropy production as directional evidence}
+
+A signed area tells us which way a pair tends to turn. How much evidence does the entire movie carry? For continuous observation, Eq.~\eqref{eq:rateIII} becomes
+\begin{equation}
+ \boxed{\sigma=\operatorname{tr}(H C_b^{-1}H^\top).}
+ \label{eq:contIV}
+\end{equation}
+This expression uses the unit diffusion matrix of Sec.~\ref{sec:dynamics}. It weights the measured asymmetry by the spatial precision. Opposite senses of circulation yield the same rate.
+
+For a camera taking a complete image every $h>0$, denote the stationary pair law by $P_h$ and its swapped law by $P_h^R$. The recorded field is a stationary Markov chain. Factoring its path density into transitions gives one copy of the mean pair log likelihood ratio per step~\cite{rp12,maes}. Its observable rate is therefore
+\begin{equation}
+ \sigma_h=\frac1h D_{\rm KL}(P_h\Vert P_h^R)\le\sigma .
+ \label{eq:pairrateIV}
+\end{equation}
+The inequality follows because discarding the motion between frames cannot increase relative entropy~\cite{cover}. For a partial record with memory, pair evidence alone need not give the path rate.
+
+For our lattice the forward and backward transitions share the same innovation power $(1-e^{-2q_b(k)h})/q_b(k)$. Their conditional means differ by the Fourier multiplier $-2i e^{-q_b(k)h}\sin(\omega h\sin k_x)$. Taking half the mean squared difference in units of the innovation variance yields
+\begin{equation}
+ \boxed{\frac{\sigma_h}{N}=\frac{2}{Nh}\sum_k
+ \frac{\sin^2(\omega h\sin k_x)}{e^{2q_b(k)h}-1}.}
+ \label{eq:sampleIV}
+\end{equation}
+The sum runs over the full Fourier lattice, counting the two real coordinates of each conjugate pair. As $h\downarrow0$ it recovers Eq.~\eqref{eq:slopeIII}. At fixed lattice size its first correction is
+\begin{equation}
+ \frac{\sigma-\sigma_h}{N}
+ =\frac{\omega^2 h}{N}\sum_k\sin^2 k_x+O(h^2).
+\end{equation}
+
+For the three rows of Fig.~\ref{fig:mapsIV}, the recorded rates per site are $0.37456$, $0.06731$, and $0.00751$ nats per unit time. The last row retains a conspicuous spatial asymmetry but only $1.24\%$ of the continuous rate. The visual contrast of a correlation map can be a poor guide to the amount of evidence accumulated per unit time.
+
+A single nonzero antisymmetric entry suffices to reject reversibility at the population level. A symmetric pair at one lag establishes reversibility of the full Markov chain sampled at that interval, while the underlying continuous process may still dissipate. Given only a short movie and no label indicating its direction, how should we decide which way it was played?

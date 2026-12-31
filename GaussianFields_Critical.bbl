@@ -1,0 +1,464 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{40}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Battle}\ \emph {et~al.}(2016)\citenamefont {Battle},
+  \citenamefont {Broedersz}, \citenamefont {Fakhri}, \citenamefont {Geyer},
+  \citenamefont {Howard}, \citenamefont {Schmidt},\ and\ \citenamefont
+  {MacKintosh}}]{battle}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Battle}}, \bibinfo {author} {\bibfnamefont {C.~P.}\ \bibnamefont
+  {Broedersz}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Fakhri}},
+  \bibinfo {author} {\bibfnamefont {V.~F.}\ \bibnamefont {Geyer}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Howard}}, \bibinfo {author}
+  {\bibfnamefont {C.~F.}\ \bibnamefont {Schmidt}},\ and\ \bibinfo {author}
+  {\bibfnamefont {F.~C.}\ \bibnamefont {MacKintosh}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Broken detailed balance at mesoscopic scales in active
+  biological systems}},\ }\href {https://doi.org/10.1126/science.aac8167}
+  {\bibfield  {journal} {\bibinfo  {journal} {Science}\ }\textbf {\bibinfo
+  {volume} {352}},\ \bibinfo {pages} {604} (\bibinfo {year}
+  {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maes}\ and\ \citenamefont {Netočn\'y}(2003)}]{maes}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Maes}}\ and\ \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Netočn\'y}},\ }\bibfield  {title} {\bibinfo {title} {{Time-Reversal and
+  Entropy}},\ }\href {https://doi.org/10.1023/A:1021026930129} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Stat. Phys.}\ }\textbf {\bibinfo {volume}
+  {110}},\ \bibinfo {pages} {269} (\bibinfo {year} {2003})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Seifert}(2005)}]{seifert}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {U.}~\bibnamefont
+  {Seifert}},\ }\bibfield  {title} {\bibinfo {title} {{Entropy Production along
+  a Stochastic Trajectory and an Integral Fluctuation Theorem}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.95.040602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {95}},\
+  \bibinfo {pages} {040602} (\bibinfo {year} {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Da~Costa}\ and\ \citenamefont
+  {Pavliotis}(2023)}]{dc}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Da~Costa}}\ and\ \bibinfo {author} {\bibfnamefont {G.~A.}\ \bibnamefont
+  {Pavliotis}},\ }\bibfield  {title} {\bibinfo {title} {{The entropy production
+  of stationary diffusions}},\ }\href
+  {https://doi.org/10.1088/1751-8121/acdf98} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. A: Math. Theor.}\ }\textbf {\bibinfo {volume} {56}},\
+  \bibinfo {pages} {365001} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ohga}\ \emph {et~al.}(2023)\citenamefont {Ohga},
+  \citenamefont {Ito},\ and\ \citenamefont {Kolchinsky}}]{ohga}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Ohga}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Ito}},\ and\
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Kolchinsky}},\ }\bibfield
+   {title} {\bibinfo {title} {Thermodynamic bound on the asymmetry of
+  cross-correlations},\ }\href {https://doi.org/10.1103/PhysRevLett.131.077101}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf
+  {\bibinfo {volume} {131}},\ \bibinfo {pages} {077101} (\bibinfo {year}
+  {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Godr\`eche}\ and\ \citenamefont {Luck}(2019)}]{gl}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Godr\`eche}}\ and\ \bibinfo {author} {\bibfnamefont {J.-M.}\ \bibnamefont
+  {Luck}},\ }\bibfield  {title} {\bibinfo {title} {Characterising the
+  nonequilibrium stationary states of ornstein--uhlenbeck processes},\ }\href
+  {https://doi.org/10.1088/1751-8121/aaf190} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. A: Math. Theor.}\ }\textbf {\bibinfo {volume} {52}},\
+  \bibinfo {pages} {035002} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Levada}(2022)}]{lev1}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~L.~M.}\
+  \bibnamefont {Levada}},\ }\bibfield  {title} {\bibinfo {title} {The curvature
+  effect in gaussian random fields},\ }\href
+  {https://doi.org/10.1088/2632-072X/ac7d2f} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. Complex.}\ }\textbf {\bibinfo {volume} {3}},\ \bibinfo
+  {pages} {035001} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Levada}(2025)}]{lev2}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~L.~M.}\
+  \bibnamefont {Levada}},\ }\bibfield  {title} {\bibinfo {title} {The geodesic
+  dispersion phenomenon in random field dynamics: probing the shape of time},\
+  }\href {https://doi.org/10.1088/2632-072X/ae0853} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Phys. Complex.}\ }\textbf {\bibinfo {volume} {6}},\
+  \bibinfo {pages} {045002} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Feng}\ and\ \citenamefont {Crooks}(2008)}]{feng}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.~H.}\ \bibnamefont
+  {Feng}}\ and\ \bibinfo {author} {\bibfnamefont {G.~E.}\ \bibnamefont
+  {Crooks}},\ }\bibfield  {title} {\bibinfo {title} {{Length of Time's
+  Arrow}},\ }\href {https://doi.org/10.1103/PhysRevLett.101.090602} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {101}},\ \bibinfo {pages} {090602} (\bibinfo {year}
+  {2008})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rold\'an}\ \emph {et~al.}(2015)\citenamefont
+  {Rold\'an}, \citenamefont {Neri}, \citenamefont {D\"orpinghaus},
+  \citenamefont {Meyr},\ and\ \citenamefont {J\"ulicher}}]{decision}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Rold\'an}}, \bibinfo {author} {\bibfnamefont {I.}~\bibnamefont {Neri}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {D\"orpinghaus}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Meyr}},\ and\ \bibinfo {author}
+  {\bibfnamefont {F.}~\bibnamefont {J\"ulicher}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Decision Making in the Arrow of Time}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.115.250602} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {115}},\
+  \bibinfo {pages} {250602} (\bibinfo {year} {2015})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Seif}\ \emph {et~al.}(2021)\citenamefont {Seif},
+  \citenamefont {Hafezi},\ and\ \citenamefont {Jarzynski}}]{seif}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Seif}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Hafezi}},\ and\
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Jarzynski}},\ }\bibfield
+  {title} {\bibinfo {title} {{Machine learning the thermodynamic arrow of
+  time}},\ }\href {https://doi.org/10.1038/s41567-020-1018-2} {\bibfield
+  {journal} {\bibinfo  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume}
+  {17}},\ \bibinfo {pages} {105} (\bibinfo {year} {2021})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Nardini}\ \emph {et~al.}(2017)\citenamefont
+  {Nardini}, \citenamefont {Fodor}, \citenamefont {Tjhung}, \citenamefont {van
+  Wijland}, \citenamefont {Tailleur},\ and\ \citenamefont {Cates}}]{nardini}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Nardini}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Fodor}},
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Tjhung}}, \bibinfo
+  {author} {\bibfnamefont {F.}~\bibnamefont {van Wijland}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Tailleur}},\ and\ \bibinfo {author}
+  {\bibfnamefont {M.~E.}\ \bibnamefont {Cates}},\ }\bibfield  {title} {\bibinfo
+  {title} {Entropy production in field theories without time-reversal symmetry:
+  Quantifying the non-equilibrium character of active matter},\ }\href
+  {https://doi.org/10.1103/PhysRevX.7.021007} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume} {7}},\ \bibinfo {pages}
+  {021007} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Seara}\ \emph {et~al.}(2021)\citenamefont {Seara},
+  \citenamefont {Machta},\ and\ \citenamefont {Murrell}}]{seara}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~S.}\ \bibnamefont
+  {Seara}}, \bibinfo {author} {\bibfnamefont {B.~B.}\ \bibnamefont {Machta}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.~P.}\ \bibnamefont {Murrell}},\
+  }\bibfield  {title} {\bibinfo {title} {{Irreversibility in dynamical phases
+  and transitions}},\ }\href {https://doi.org/10.1038/s41467-020-20281-2}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Commun.}\ }\textbf {\bibinfo
+  {volume} {12}},\ \bibinfo {pages} {392} (\bibinfo {year} {2021})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Sekizawa}\ \emph {et~al.}(2024)\citenamefont
+  {Sekizawa}, \citenamefont {Ito},\ and\ \citenamefont {Oizumi}}]{sek}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Sekizawa}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Ito}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Oizumi}},\ }\bibfield
+  {title} {\bibinfo {title} {Decomposing thermodynamic dissipation of linear
+  langevin systems via oscillatory modes and its application to neural
+  dynamics},\ }\href {https://doi.org/10.1103/PhysRevX.14.041003} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume}
+  {14}},\ \bibinfo {pages} {041003} (\bibinfo {year} {2024})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Caballero}\ and\ \citenamefont {Cates}(2020)}]{cc}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Caballero}}\ and\ \bibinfo {author} {\bibfnamefont {M.~E.}\ \bibnamefont
+  {Cates}},\ }\bibfield  {title} {\bibinfo {title} {Stealth entropy production
+  in active field theories near ising critical points},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.124.240604} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {124}},\
+  \bibinfo {pages} {240604} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hohenberg}\ and\ \citenamefont
+  {Halperin}(1977)}]{critical}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~C.}\ \bibnamefont
+  {Hohenberg}}\ and\ \bibinfo {author} {\bibfnamefont {B.~I.}\ \bibnamefont
+  {Halperin}},\ }\bibfield  {title} {\bibinfo {title} {{Theory of dynamic
+  critical phenomena}},\ }\href {https://doi.org/10.1103/RevModPhys.49.435}
+  {\bibfield  {journal} {\bibinfo  {journal} {Rev. Mod. Phys.}\ }\textbf
+  {\bibinfo {volume} {49}},\ \bibinfo {pages} {435} (\bibinfo {year}
+  {1977})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Skinner}\ and\ \citenamefont {Dunkel}(2021)}]{skin}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~J.}\ \bibnamefont
+  {Skinner}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Dunkel}},\ }\bibfield  {title} {\bibinfo {title} {Improved bounds on entropy
+  production in living systems},\ }\href
+  {https://doi.org/10.1073/pnas.2024300118} {\bibfield  {journal} {\bibinfo
+  {journal} {Proc. Natl. Acad. Sci. USA}\ }\textbf {\bibinfo {volume} {118}},\
+  \bibinfo {pages} {e2024300118} (\bibinfo {year} {2021})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Jia}(2016)}]{jia}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Jia}},\ }\bibfield  {title} {\bibinfo {title} {A solution to the reversible
+  embedding problem for finite markov chains},\ }\href
+  {https://doi.org/10.1016/j.spl.2016.04.020} {\bibfield  {journal} {\bibinfo
+  {journal} {Stat. Probab. Lett.}\ }\textbf {\bibinfo {volume} {116}},\
+  \bibinfo {pages} {122} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bauer}\ \emph {et~al.}(2025)\citenamefont {Bauer},
+  \citenamefont {Seifert},\ and\ \citenamefont {van~der Meer}}]{bauer}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~T.}\ \bibnamefont
+  {Bauer}}, \bibinfo {author} {\bibfnamefont {U.}~\bibnamefont {Seifert}},\
+  and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {van~der Meer}},\
+  }\bibfield  {title} {\bibinfo {title} {{Stroboscopic measurements in Markov
+  networks: Exact generator reconstruction vs. thermodynamic inference}},\
+  }\href {https://doi.org/10.1088/1751-8121/adbc52} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Phys. A: Math. Theor.}\ }\textbf {\bibinfo {volume}
+  {58}},\ \bibinfo {pages} {125001} (\bibinfo {year} {2025})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Rodgers}(2026)}]{rodgers}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Rodgers}},\ }\href {https://doi.org/10.5281/zenodo.22434924} {\bibinfo
+  {title} {Minimum dissipation from scalar gaussian spectra and finite-lag
+  bounds for incomplete observations}},\ \bibinfo {howpublished} {Zenodo
+  preprint} (\bibinfo {year} {2026})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cisneros}\ \emph {et~al.}(2023)\citenamefont
+  {Cisneros}, \citenamefont {Fakhri},\ and\ \citenamefont
+  {Horowitz}}]{cisneros}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.~A.}\ \bibnamefont
+  {Cisneros}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Fakhri}},\
+  and\ \bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont {Horowitz}},\
+  }\bibfield  {title} {\bibinfo {title} {{Dissipative timescales from
+  coarse-graining irreversibility}},\ }\href
+  {https://doi.org/10.1088/1742-5468/acdce6} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Stat. Mech.}\ }\textbf {\bibinfo {volume} {2023}},\ \bibinfo
+  {pages} {073201} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yue}\ \emph {et~al.}(2021)\citenamefont {Yue},
+  \citenamefont {Thunberg}, \citenamefont {Ljung}, \citenamefont {Yuan},\ and\
+  \citenamefont {Goncalves}}]{yue}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Yue}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Thunberg}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Ljung}}, \bibinfo
+  {author} {\bibfnamefont {Y.}~\bibnamefont {Yuan}},\ and\ \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Goncalves}},\ }\bibfield  {title} {\bibinfo
+  {title} {System aliasing in dynamic network reconstruction: Issues on low
+  sampling frequencies},\ }\href {https://doi.org/10.1109/TAC.2020.3042487}
+  {\bibfield  {journal} {\bibinfo  {journal} {IEEE Trans. Autom. Control}\
+  }\textbf {\bibinfo {volume} {66}},\ \bibinfo {pages} {5788} (\bibinfo {year}
+  {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Besag}(1974)}]{besag}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Besag}},\ }\bibfield  {title} {\bibinfo {title} {{Spatial Interaction and
+  the Statistical Analysis of Lattice Systems}},\ }\href
+  {https://doi.org/10.1111/j.2517-6161.1974.tb00999.x} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. R. Stat. Soc. Ser. B}\ }\textbf {\bibinfo {volume}
+  {36}},\ \bibinfo {pages} {192} (\bibinfo {year} {1974})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Rue}\ and\ \citenamefont {Held}(2005)}]{rue}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Rue}}\ and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Held}},\
+  }\href@noop {} {\emph {\bibinfo {title} {{Gaussian Markov Random Fields:
+  Theory and Applications}}}}\ (\bibinfo  {publisher} {Chapman and Hall/CRC},\
+  \bibinfo {address} {Boca Raton},\ \bibinfo {year} {2005})\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Cover}\ and\ \citenamefont {Thomas}(2006)}]{cover}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.~M.}\ \bibnamefont
+  {Cover}}\ and\ \bibinfo {author} {\bibfnamefont {J.~A.}\ \bibnamefont
+  {Thomas}},\ }\href@noop {} {\emph {\bibinfo {title} {Elements of Information
+  Theory}}},\ \bibinfo {edition} {2nd}\ ed.\ (\bibinfo  {publisher} {Wiley},\
+  \bibinfo {address} {Hoboken, NJ},\ \bibinfo {year} {2006})\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Duncan}\ \emph {et~al.}(2016)\citenamefont {Duncan},
+  \citenamefont {Lelièvre},\ and\ \citenamefont {Pavliotis}}]{duncan}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~B.}\ \bibnamefont
+  {Duncan}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Lelièvre}},\
+  and\ \bibinfo {author} {\bibfnamefont {G.~A.}\ \bibnamefont {Pavliotis}},\
+  }\bibfield  {title} {\bibinfo {title} {{Variance Reduction Using
+  Nonreversible Langevin Samplers}},\ }\href
+  {https://doi.org/10.1007/s10955-016-1491-2} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Stat. Phys.}\ }\textbf {\bibinfo {volume} {163}},\ \bibinfo
+  {pages} {457} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Karatzas}\ and\ \citenamefont
+  {Shreve}(1998)}]{karatzas}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Karatzas}}\ and\ \bibinfo {author} {\bibfnamefont {S.~E.}\ \bibnamefont
+  {Shreve}},\ }\href {https://doi.org/10.1007/978-1-4612-0949-2} {\emph
+  {\bibinfo {title} {Brownian Motion and Stochastic Calculus}}},\ \bibinfo
+  {edition} {2nd}\ ed.\ (\bibinfo  {publisher} {Springer},\ \bibinfo {address}
+  {New York},\ \bibinfo {year} {1998})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pantazis}\ and\ \citenamefont
+  {Katsoulakis}(2013)}]{pantazis}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Pantazis}}\ and\ \bibinfo {author} {\bibfnamefont {M.~A.}\ \bibnamefont
+  {Katsoulakis}},\ }\bibfield  {title} {\bibinfo {title} {{A relative entropy
+  rate method for path space sensitivity analysis of stationary complex
+  stochastic dynamics}},\ }\href {https://doi.org/10.1063/1.4789612} {\bibfield
+   {journal} {\bibinfo  {journal} {J. Chem. Phys.}\ }\textbf {\bibinfo {volume}
+  {138}},\ \bibinfo {pages} {054115} (\bibinfo {year} {2013})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Teitsworth}\ and\ \citenamefont {Neu}(2022)}]{neu}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Teitsworth}}\ and\ \bibinfo {author} {\bibfnamefont {J.~C.}\ \bibnamefont
+  {Neu}},\ }\bibfield  {title} {\bibinfo {title} {{Stochastic line integrals
+  and stream functions as metrics of irreversibility and heat transfer}},\
+  }\href {https://doi.org/10.1103/PhysRevE.106.024124} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. E}\ }\textbf {\bibinfo {volume} {106}},\
+  \bibinfo {pages} {024124} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Strang}(2024)}]{strang}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Strang}},\ }\bibfield  {title} {\bibinfo {title} {{A theoretical review of
+  area production rates as test statistics for detecting nonequilibrium
+  dynamics in Ornstein--Uhlenbeck processes}},\ }\href
+  {https://doi.org/10.3390/axioms13120820} {\bibfield  {journal} {\bibinfo
+  {journal} {Axioms}\ }\textbf {\bibinfo {volume} {13}},\ \bibinfo {pages}
+  {820} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tong}\ and\ \citenamefont {Zhang}(2005)}]{tongIV}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Tong}}\ and\ \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont {Zhang}},\
+  }\bibfield  {title} {\bibinfo {title} {On time-reversibility of multivariate
+  linear processes},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {Statistica Sinica}\ }\textbf {\bibinfo {volume} {15}},\ \bibinfo {pages}
+  {495} (\bibinfo {year} {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rold\'an}\ and\ \citenamefont
+  {Parrondo}(2012)}]{rp12}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Rold\'an}}\ and\ \bibinfo {author} {\bibfnamefont {J.~M.~R.}\ \bibnamefont
+  {Parrondo}},\ }\bibfield  {title} {\bibinfo {title} {{Entropy production and
+  Kullback-Leibler divergence between stationary trajectories of discrete
+  systems}},\ }\href {https://doi.org/10.1103/PhysRevE.85.031129} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. E}\ }\textbf {\bibinfo {volume}
+  {85}},\ \bibinfo {pages} {031129} (\bibinfo {year} {2012})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Craig}(1991)}]{craigV}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~W.}\ \bibnamefont
+  {Craig}},\ }\bibfield  {title} {\bibinfo {title} {A new, simple and exact
+  result for calculating the probability of error for two-dimensional signal
+  constellations},\ }in\ \href {https://doi.org/10.1109/MILCOM.1991.258319}
+  {\emph {\bibinfo {booktitle} {MILCOM 91 Conference Record}}}\ (\bibinfo
+  {year} {1991})\ pp.\ \bibinfo {pages} {571--575}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Simon}\ and\ \citenamefont {Alouini}(1998)}]{simon}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~K.}\ \bibnamefont
+  {Simon}}\ and\ \bibinfo {author} {\bibfnamefont {M.-S.}\ \bibnamefont
+  {Alouini}},\ }\bibfield  {title} {\bibinfo {title} {A unified approach to the
+  performance analysis of digital communication over generalized fading
+  channels},\ }\href {https://doi.org/10.1109/5.705532} {\bibfield  {journal}
+  {\bibinfo  {journal} {Proc. IEEE}\ }\textbf {\bibinfo {volume} {86}},\
+  \bibinfo {pages} {1860} (\bibinfo {year} {1998})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Potters}\ and\ \citenamefont
+  {Bialek}(1994)}]{potters94}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Potters}}\ and\ \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {Bialek}},\ }\bibfield  {title} {\bibinfo {title} {Statistical mechanics and
+  visual signal processing},\ }\href {https://doi.org/10.1051/jp1:1994219}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Phys. I France}\ }\textbf
+  {\bibinfo {volume} {4}},\ \bibinfo {pages} {1755} (\bibinfo {year}
+  {1994})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hall}\ and\ \citenamefont {Pham}(2010)}]{hall10}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Hall}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Pham}},\
+  }\bibfield  {title} {\bibinfo {title} {Optimal properties of centroid-based
+  classifiers for very high-dimensional data},\ }\href
+  {https://doi.org/10.1214/09-AOS736} {\bibfield  {journal} {\bibinfo
+  {journal} {Ann. Stat.}\ }\textbf {\bibinfo {volume} {38}},\ \bibinfo {pages}
+  {1071} (\bibinfo {year} {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Schmidt}\ \emph {et~al.}(2018)\citenamefont
+  {Schmidt}, \citenamefont {Santurkar}, \citenamefont {Tsipras}, \citenamefont
+  {Talwar},\ and\ \citenamefont {Madry}}]{schmidt18}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Schmidt}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Santurkar}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Tsipras}}, \bibinfo
+  {author} {\bibfnamefont {K.}~\bibnamefont {Talwar}},\ and\ \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Madry}},\ }\bibfield  {title} {\bibinfo
+  {title} {{Adversarially Robust Generalization Requires More Data}},\ }in\
+  \href {https://arxiv.org/abs/1804.11285} {\emph {\bibinfo {booktitle}
+  {Advances in Neural Information Processing Systems}}},\ Vol.~\bibinfo
+  {volume} {31}\ (\bibinfo {year} {2018})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rudelson}\ and\ \citenamefont
+  {Vershynin}(2013)}]{rv13}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Rudelson}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Vershynin}},\ }\bibfield  {title} {\bibinfo {title} {{Hanson-Wright
+  inequality and sub-gaussian concentration}},\ }\href
+  {https://doi.org/10.1214/ECP.v18-2865} {\bibfield  {journal} {\bibinfo
+  {journal} {Electron. Commun. Probab.}\ }\textbf {\bibinfo {volume} {18}},\
+  \bibinfo {pages} {82} (\bibinfo {year} {2013})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ghosal}\ and\ \citenamefont {Bisker}(2022)}]{ghosal}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Ghosal}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Bisker}},\ }\bibfield  {title} {\bibinfo {title} {Inferring entropy
+  production rate from partially observed langevin dynamics under
+  coarse-graining},\ }\href {https://doi.org/10.1039/D2CP03064K} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Chem. Chem. Phys.}\ }\textbf {\bibinfo
+  {volume} {24}},\ \bibinfo {pages} {24021} (\bibinfo {year}
+  {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Argun}\ \emph {et~al.}(2017)\citenamefont {Argun},
+  \citenamefont {Soni}, \citenamefont {Dabelow}, \citenamefont {Bo},
+  \citenamefont {Pesce}, \citenamefont {Eichhorn},\ and\ \citenamefont
+  {Volpe}}]{argunVIII}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Argun}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Soni}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Dabelow}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Bo}}, \bibinfo {author}
+  {\bibfnamefont {G.}~\bibnamefont {Pesce}}, \bibinfo {author} {\bibfnamefont
+  {R.}~\bibnamefont {Eichhorn}},\ and\ \bibinfo {author} {\bibfnamefont
+  {G.}~\bibnamefont {Volpe}},\ }\bibfield  {title} {\bibinfo {title}
+  {Experimental realization of a minimal microscopic heat engine},\ }\href
+  {https://doi.org/10.1103/PhysRevE.96.052106} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. E}\ }\textbf {\bibinfo {volume} {96}},\ \bibinfo
+  {pages} {052106} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\end{thebibliography}%

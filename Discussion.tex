@@ -1,0 +1,66 @@
+\section{Discussion and conclusions}
+\label{sec:discussion}
+
+The camera in Fig.~\ref{fig:budget} keeps the same 941 numbers from each of two images. On the largest lattice it succeeds about nine times in ten in the critical window and barely more than half the time at fixed mass. Why should moving closer to criticality change what the camera can see?
+
+\subsection{What criticality buys the observer}
+
+A long wave in our locally driven field turns through only a small angle between frames. Away from criticality, random innovations overwhelm that small displacement as its wavelength grows. Near the stability boundary the wave has a larger typical amplitude. A smaller angle applied to a larger radius can produce a detectable displacement. The number of useful witnesses then grows with the number of long waves observed. This is why a bounded budget can meet a fixed accuracy target, while error approaching zero still demands increasing the budget. The precise threshold depends on the dispersion and the drive. The Supplemental Material gives conditions for other Gaussian fields.
+
+\subsection{Where does the arrow of time hide?}
+
+In a stationary Gaussian field, the evidence lies in which fluctuation tends to precede which other fluctuation. Either observer in Fig.~\ref{fig:neighbors} can watch a single pixel indefinitely and see a reversible process. Together they can ask whether a brightening on the left predicts a brightening on the right better than the reverse. The difference survives averaging even when the two pixels have identical brightness distributions.
+
+For jointly Gaussian variables that are even under time reversal, these comparisons exhaust the available tests of reversibility in the population, provided we include every pair of coordinates and every lag. A single asymmetric cross-covariance suffices to establish a direction. To rule one out requires symmetry at all lags. The signed areas of Sec.~\ref{sec:visibility} turn this distinction into a measurement. For the commuting dynamics studied here, the optimal classifier combines those areas with weights determined by the spatial couplings and the camera interval.
+
+\subsection{Entropy, spatial organization and irreversibility}
+
+A snapshot tells us how often a configuration occurs. To measure a current, we must also know how probability moves through that configuration. The two rows of Fig.~\ref{fig:mapsVI} share the entire stationary distribution, including its entropy and spatial correlations. We even matched the total continuous entropy production. Yet with 49 long-wavelength coordinates the uniform-speed field permits $80.06\%$ accuracy, exceeding the $74.47\%$ available from all 4096 coordinates of the locally driven field at the same frame spacing.
+
+The difference has a physical origin. Near criticality the broadest patterns persist longest. The local drive also turns them more slowly, offsetting the increase in their lifetime. The nonlocal drive maintains the angular speed of every active plane. This comparison singles out the long-wavelength behavior of the driving mechanism as a condition for concentrating dissipation in slow fluctuations. A static power spectrum alone cannot establish that condition.
+
+\subsection{Why detecting irreversibility is different from measuring dissipation}
+
+How much information does it take to recognize the direction of a movie? Imagine that the person operating the projector records the outcome of a fair coin toss on a slip of paper. The viewer needs to recover one bit. Measuring dissipation asks how rapidly the log evidence accumulates, even after the viewer is already confident about the answer.
+
+More precisely, let $D$ be the fair playback label, $Y$ the recording and $e_*=1-p_*$ the optimal error probability. The binary form of Fano's inequality~\cite{cover} gives
+\begin{equation}
+ 1-H_2(e_*)\le I(D;Y)\le 1\quad\text{(bits)},
+ \label{eq:bitVIII}
+\end{equation}
+where $H_2$ is binary entropy with base-two logarithms. Equivalently $I(D;Y)$ is the Jensen--Shannon divergence of the two observed laws in bits~\cite{feng}. The lower bound follows because the optimal guess and a single indicator of whether it was wrong determine $D$. In contrast, the mean forward log likelihood ratio in Eq.~\eqref{eq:oddsV} is a relative entropy measured in nats and has no one-bit ceiling.
+
+For the local drive at $L=2048$ in Sec.~\ref{sec:spectrum}, the two retained images of the low-frequency band give $97.17\%$ optimal accuracy by quadrature. They carry at least $0.814$ bit about the coin toss, although the band accounts for only $0.106\%$ of continuous dissipation. In the limit of Eq.~\eqref{eq:distinctionVI}, the viewer recovers the full bit. The number of observed modes grows, as does their absolute evidence. Their share of the total vanishes because the rest of the field contributes still more. This distinction matters whenever a successful classifier is used to make claims about how much dissipation has been measured.
+
+\subsection{What a reversible movie can tell us about an irreversible world}
+
+At a half turn the opposite extreme occurs. In Fig.~\ref{fig:cameraVII} the direction label is independent of the entire sampled movie. Recording more frames at the same spacing cannot recover even a fraction of the bit. Nevertheless, an active coordinate at an odd half turn has negative lagged autocorrelation. This statistic survives playback reversal. It can therefore exclude a class of physical mechanisms without identifying which end of the movie came first.
+
+Time-symmetric evidence for hidden dissipation has precedents in coarse-grained networks~\cite{skin}. Here even the signed autocorrelation of a single measured mode supplies a test. The exclusion applies to stationary continuous-time Markov dynamics satisfying ordinary detailed balance, for which the autocorrelation of a real observable cannot be negative. A positive lower bound on the dissipation in Sec.~\ref{sec:camera} uses the additional uniform-speed model. At an even half turn the same sampled field admits a zero-drive explanation. Thus even among perfectly reversible movies, some constrain the underlying dynamics more strongly than others.
+
+\subsection{The role of observation and experimental design}
+A training example can itself contain many independent measurements. In our local Gaussian model the individual waves vote on the same drift. This spatial replication explains how a learner can need just one labeled pair while still requiring a growing number of coordinates. The argument would fail if the training and test images had unrelated drift directions.
+
+Suppose a time-reversal classifier performs at chance. A useful next measurement is the ordinary autocorrelation of the same modes. If it remains appreciable, record at intervals slightly shorter and longer than the suspected resonance. In the model of Fig.~\ref{fig:visibleVII}, the signed correlation changes sign while the sampled rate rises quadratically on both sides. If the memory has already decayed, shorten the interval first.
+
+The calculations assume instantaneous exposures, a known drive family and fixed time stamps. A second sampling rate can provide a check against synchronization. At $h=4$, repeating the blind interval leaves the accuracy at $50\%$, whereas using $4/\sqrt{2}$ for the second independent pair raises it to $99.53\%$. The second pair supplies all the evidence in this example. For a fixed recording duration, a sufficiently fast acquisition also allows several coarser schedules to be tested afterward. Their estimates share frames and must be treated as dependent. In learning experiments, whole recordings should be assigned to training or test sets before generating clips or reversed copies.
+
+\subsection{Implications for complex physical and biological systems}
+
+Two experimental examples illustrate what could be tested. Argun \emph{et al.} measured gyration and heat flow in an optically trapped colloidal particle coupled to two heat baths~\cite{argunVIII}. A comparison of the two-coordinate circulation at several frame spacings with the independently characterized heat flow could separate the effect of observation from a change in the driving conditions.
+
+In living systems, Battle \emph{et al.} examined probability fluxes in a plane spanned by the angle and curvature of a primary cilium~\cite{battle}. One could ask how much of the directional signal in those two measurements survives temporal subsampling, and whether the answer changes when the two variables are analyzed separately. These experiments motivate tests of the framework. Neither requires the biological or colloidal system to share the exact common-frequency resonance of our lattice.
+
+\subsection{Limitations and open questions}
+
+The Gaussian assumption makes the covariance criterion complete. Beyond Gaussianity, a movie can have symmetric two-point correlations and still reveal its direction through higher-order statistics. Hidden variables and detector noise can introduce memory, making the evidence in successive pairs nonadditive. Variables such as momenta change sign under physical time reversal. In their presence an equilibrium process can exhibit negative position correlations.
+
+The exponent formulas describe independent Gaussian planes with specified infrared power laws, angular coverage and fixed lag. In particular, the one-label result uses the two-dimensional local model. The generalized dispersion tests concern the known-drift decision. For nonlinear interacting fields even matching two-point spectra need not fix the likelihood or the variance of the pooled vote. Extending either threshold would require control over correlations between planes and over higher moments. A common blind interval requires commensurate frequencies. A spread of frequencies may leave a minimum with residual evidence. The interpretation of a path likelihood ratio as physical entropy production also requires the appropriate reversal and a thermodynamically consistent model of the environment~\cite{seifert,dc}. For a phenomenological movie alone we can quantify statistical distinguishability.
+
+Two open questions follow. How large a spread of rotation frequencies can an experiment tolerate before a resonance becomes indistinguishable from ordinary relaxation? In an interacting field with dependent modes, can a vanishing fraction of dissipation still supply essentially the entire playback bit? Both questions require controlling finite recording time as well as spatial resolution.
+
+\subsection{Concluding remarks}
+
+Return one last time to the camera. Keeping every fourth frame of the traveling pattern in Fig.~\ref{fig:movies} removes the evidence that it traveled to the right. Restoring an intermediate frame lets us compare how well the same patch predicts a fluctuation to its right and to its left. What the camera missed was the order in which those places brightened.
+
+A movie played backward may look perfectly natural even when the physical system that produced it continuously dissipates energy. Conversely, a small collection of fluctuations may reveal the direction of time while accounting for almost none of that dissipation. In a Gaussian random field the arrow of time is encoded in the relationships between fluctuations. Criticality changes how many of those relationships we need to observe. The rhythm of observation can still conceal them all.

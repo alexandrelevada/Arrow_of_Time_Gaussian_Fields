@@ -1,0 +1,172 @@
+\section{How criticality changes the number of modes needed}
+\label{sec:spectrum}
+
+What does an observer gain when the longest waves live longer? We first answer this question for the local scalar field. We then change the current at fixed snapshot law to see which conclusions depend on the mechanism of motion.
+
+\subsection{Decomposing a random field into collective modes}
+
+A stripe can change position without changing its contrast. In a Fourier description, its cosine and sine amplitudes rotate into one another. The squared distance from the origin measures the strength of the pattern, while the sense of rotation records its direction of motion. This suggests measuring irreversibility separately at each wavelength~\cite{nardini,seara,sek}.
+
+Keep the scalar field, periodic lattice and unit diffusion of Sec.~\ref{sec:dynamics}. In Fourier coordinates, let the drift multiplier be $-q_b(k)-i\nu_k$, with $\nu_{-k}=-\nu_k$ modulo reciprocal lattice vectors. Each conjugate pair describes one real plane. Its two coordinates relax at rate $q_b(k)$ and turn at angular speed $|\nu_k|$. Self-conjugate modes are real and cannot turn. The stationary power and the decay time of the correlation envelope are
+\begin{equation}
+ S_b(k)=1/q_b(k),\qquad \tau_k=1/q_b(k).
+\end{equation}
+Their numerical equality follows from our noise normalization. Neither quantity reveals the angular speed.
+
+\subsection{Where is entropy produced?}
+
+The squared current velocity in a rotating plane is the squared angular speed times the squared radius. Averaging over that radius gives $2\nu_k^2/q_b(k)$ per plane. Equivalently, summing over the full lattice of wave vectors gives
+\begin{equation}
+ \boxed{\sigma=\sum_k\sigma_k,\qquad \sigma_k=\nu_k^2\tau_k.}
+ \label{eq:weightsVI}
+\end{equation}
+Each of $k$ and $-k$ contributes half the plane's rate. In this convention a band closed under conjugation contains as many real coordinates as wave vectors. A large fluctuation contributes little if it barely turns. In particular, the spatial average is the most powerful mode for $b>0$ and carries exactly zero directional evidence here.
+
+\subsection{Two frames and a limited view of the field}
+
+Let $m_L=1-b>0$, $N=L^2$ and $k=2\pi n/L$ with signed integer index $n$. Keep the disk $K_R=\{k:|n|\le R\}$ and write $M=|K_R|$ for its real dimension. We use complete shells, including the uninformative mean, and the same disk in both frames. Assume that the observer knows the law, that $h>0$ and $\omega\ne0$ are fixed, and that the local drift of Eq.~\eqref{eq:asymdrift} acts throughout. Each retained plane evolves independently of the omitted ones, so the decision rule and Eq.~\eqref{eq:accuracyV} restrict exactly to this disk.
+
+Define $V_L=\sum_{K_R}v_k$, twice the relative entropy of the observed pair. The optimal error tends to zero exactly when $V_L$ diverges (Supplemental Material). For $R\to\infty$ and $R/L\to0$, we find
+\[
+ \boxed{\displaystyle V_L\asymp \frac{M^2}{N m_L+M}.}
+\]
+The symbol $\asymp$ means upper and lower bounds by constant multiples, independent of $L$. To see the scaling, $q_b(k)$ is comparable to $m_L+|k|^2$ at long wavelengths. Equation~(46) then gives $v_k\asymp k_x^2/(m_L+|k|^2)$. The largest possible order of one contribution is $(R/L)^2/[m_L+(R/L)^2]$. A fixed fraction of the disk attains this order, namely the outer half in radius with $|k_x|\ge |k|/2$. Multiplying by $M\sim\pi R^2$ proves the estimate.
+
+\subsection{A fixed target and a vanishing error}
+
+Let $M_p$ denote the smallest disk size attaining a fixed success probability $1/2<p<1$. For fixed mass $m>0$, the asymptotic budget is
+\[
+ \frac{M_p}{\sqrt N}\longrightarrow
+ \frac{\Phi^{-1}(p)\sqrt{e^{2mh}-1}}{|\omega|h\sqrt{\pi}}.
+\]
+Here $\Phi$ is the standard normal distribution function. At $m_L=\kappa/L^2$ for fixed $\kappa>0$, $M_p$ stays bounded. A finite collection of low modes now retains a finite amount of evidence as $L$ grows. One can choose a sufficiently large fixed disk for any fixed target below certainty. The constant depends on the drive, target, lag and $\kappa$.
+
+For Fig.~\ref{fig:budget} we evaluated successive complete shells by monotone search. At $L=8192$ the smallest disks attaining $90\%$ contain 10893 coordinates at $m_L=0.004$, 2441 at $m_L=1/L$ and 941 at $m_L=16/L^2$. Keeping 941 throughout gives accuracies of $54.65\%$, $71.99\%$ and $90.09\%$ at that size. The neighboring shell with 933 coordinates reaches only $89.99\%$ in the critical window. Two independent integral representations agree at each threshold (Supplemental Material).
+
+For error tending to zero the requirement is stronger. Within the same family of growing subextensive disks,
+\[
+ \boxed{\displaystyle p_*\to1\quad\Longleftrightarrow\quad
+ \frac{M}{\sqrt{1+N m_L}}\to\infty.}
+\]
+With $M\sim N^\alpha$, the threshold exponent is $1/2$ at fixed mass and zero in the critical window. Zero means that \emph{any diverging} disk suffices there. A fixed disk has nonzero limiting error. For intermediate $m_L\asymp L^{-\gamma}$, $0<\gamma<2$, the threshold is $(2-\gamma)/4$. This law describes the prescribed low-pass camera. An observer free to select isolated modes from the bulk could instead collect a growing set with finite evidence per coordinate even at fixed mass.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.98\textwidth]{Figure10.pdf}
+\caption{\textbf{Where does the arrow of time reside?}
+Each square is the Fourier lattice centered at zero, with $k_x$ horizontal and $k_y$ vertical, both spanning $[-\pi,\pi)$. Power and relaxation time share a map in our units. The second column shows $|\nu_k|$. The last two show rates per real coordinate in continuous time and at frame spacing $h=3$. Scales are logarithmic except for speed. Zeros and values below the displayed range are dark. The two rows have identical power and the same total continuous rate, but differ in the wavelengths that carry it.}
+\label{fig:mapsVI}
+\end{figure*}
+
+\subsection{Spatial scales and irreversible currents}
+
+We compare two ways of moving the same patterns. The nearest-neighbor difference of Eq.~\eqref{eq:asymdrift} and a second, spatially nonlocal drive have frequencies
+\begin{align}
+ \nu_k^{\rm loc}&=\omega\sin k_x,\\
+ \nu_k^{\rm uni}&=\Omega\,\operatorname{sgn}(\sin k_x).
+ \label{eq:drivesVI}
+\end{align}
+We set both to zero on $k_x=0$ and the Nyquist line $k_x=-\pi$ for even $L$. In the second field every active plane turns at the same speed. This is a discrete Hilbert transform along each row. It requires couplings over many sites. It does not translate every wavelength by the same distance. Both drives are real skew operators in pixel coordinates and commute with $Q_b$, so both preserve exactly the same Gaussian law.
+
+To isolate the distribution of dissipation across scales in Fig.~\ref{fig:mapsVI}, set $L=64$, $b=0.996$, $\omega=0.03$ and choose
+\begin{equation}
+ \Omega^2=\omega^2
+ \frac{\sum_k\sin^2 k_x/q_b(k)}
+      {\sum_{k:\,\sin k_x\ne0}1/q_b(k)} .
+ \label{eq:matchVI}
+\end{equation}
+This gives $\Omega\simeq0.01779$ and $\sigma=2.23072$ nats per unit time for each complete field. The weak drives keep two-frame classification away from saturation. We match rates on this finite lattice only.
+
+\subsection{Critical slowing down and dissipative amplification}
+
+As $b$ approaches one, broad fluctuations persist longer~\cite{critical}. Write $m=1-b$ and $c_b=3b/8$. At small wave number,
+\begin{equation}
+ q_b(k)=m+c_b|k|^2+O(|k|^4).
+\end{equation}
+For local drift the low-frequency contribution is approximately $\omega^2 k_x^2/(m+c_b|k|^2)$. The longer lifetime is offset by a smaller angular speed. For uniform speed the numerator stays equal to $\Omega^2$ on active modes. A ring of radius $k$ and width $dk$ then contributes proportionally to $dk/k$ above the mass cutoff. Each octave of long wavelengths contributes approximately the same amount of dissipation.
+
+The distinction extends beyond the two examples. Any fixed finite-range, translation-invariant skew drift on a scalar lattice has an odd, smooth frequency symbol. It vanishes at least linearly at the origin. With this quadratic dispersion its mode rates remain bounded there. The nonlocal drive evades the argument because its symbol is discontinuous. Critical slowing down alone does not imply concentration of dissipation at long wavelengths.
+
+\subsection{Recovering irreversibility from a small number of modes}
+
+We now ask what fraction of the continuous entropy production these same disks capture. The continuous fraction is $F(K)=\sum_{k\in K}\sigma_k/\sigma$. Consider $m=\kappa/L^2$ with fixed $\kappa>0$, fixed nonzero drive amplitudes, and $R=L^\alpha/\sqrt{\pi}$, $0<\alpha<1$. The number retained is asymptotic to $N^\alpha$. We obtain
+\begin{equation}
+ \boxed{\lim_{L\to\infty} F(K_R)=
+ \begin{cases}
+ 0&\text{local drift},\\
+ \alpha&\text{uniform speed}.
+ \end{cases}}
+ \label{eq:limitVI}
+\end{equation}
+
+For local drift, the mode rates are uniformly bounded and a fixed region away from zero supplies a positive rate per site. Thus even the best set of $o(N)$ coordinates in complete planes retains a vanishing share. For the disk, a sector with $|k_x|\ge |k|/2$ supplies a matching lower bound of order $R^2$ to the numerator.
+
+For uniform speed, put $c=3/8$. On the disk the rate per lattice site is
+\begin{equation}
+ \frac{1}{N}\sum_{K_R}\sigma_k
+ =\frac{\Omega^2}{2\pi c}\log R+O(1).
+\end{equation}
+Indeed, replacing $L^2q_b(2\pi n/L)$ by $\kappa+4\pi^2c|n|^2$ in the reciprocal costs $O(L^{-2})$ per index within a fixed small wave-number disk. Removing the inactive axis costs a bounded sum of order $\sum_{j\ge1}j^{-2}$. Comparing the remaining radial sum to its integral over unit cells gives a bounded error because the gradient decays as $|n|^{-3}$. Extending to the full lattice replaces $\log R$ by $\log L$ with bounded remainder. Their ratio gives Eq.~\eqref{eq:limitVI}. The correction can decay as slowly as $1/\log L$. We never set $b=1$ on a finite lattice.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.98\textwidth]{Figure11.pdf}
+\caption{\textbf{Which spatial scales reveal the direction of time?}
+(a--c) Successively larger disks retain the longest wavelengths first, using the matched fields of Fig.~\ref{fig:mapsVI}. Dots indicate 49 of 4096 real coordinates. Panel (a) includes the common fraction of snapshot power. Panel (b) normalizes by each field's own sampled rate at $h=3$. Panel (c) gives absolute Bayes accuracy. (d) A separate size sequence with $1-b=16/L^2$ and $R=\sqrt{L/\pi}$ retains approximately $L$ coordinates. The dotted line is the uniform-speed limit of $50\%$. All curves use spectral sums or quadrature.}
+\label{fig:recoveryVI}
+\end{figure*}
+
+\subsection{Which spatial patterns carry directional evidence?}
+
+The retained planes evolve independently of the discarded ones. Consequently Eq.~\eqref{eq:sampleIV} applies separately to each plane, even though an arbitrary partial observation need not be Markovian. For $\nu_k\ne0$ the recorded fraction is
+\begin{equation}
+ \frac{\sigma_{h,k}}{\sigma_k}=
+ \frac{2q_b(k)h}{e^{2q_b(k)h}-1}
+ \left(\frac{\sin(\nu_k h)}{\nu_k h}\right)^2.
+ \label{eq:filtersVI}
+\end{equation}
+The first factor measures loss of memory. The second measures ambiguity about the angle turned between photographs. A slow pattern can retain its contrast yet turn through a half revolution, leaving no evidence of which way it turned.
+
+At $h=3$ the matched fields give total sampled rates of $0.28919$ and $0.85560$ nats per unit time for local drift and uniform speed, respectively. The disk $|n|\le4$ captures $29.99\%$ of snapshot power in either field. It captures $2.11\%$ versus $23.66\%$ of continuous dissipation and $14.63\%$ versus $57.34\%$ of the respective sampled rates. Figure~\ref{fig:recoveryVI}(d) also shows why the asymptotic statement requires care. Even at $L=2048$, the uniform-speed share is $36.25\%$, still well below its limit of $50\%$.
+
+\subsection{Entropy production and classification efficiency}
+
+For a retained band $K$, evaluate Eq.~\eqref{eq:accuracyV} using only $k\in K$ and $v_k=2h\sigma_{h,k}$. With all coordinates the optimal accuracies are $74.47\%$ and $86.96\%$, respectively. With only 49 they are $59.86\%$ and $80.06\%$. Thus, at the same continuous dissipation, the long waves of the second field alone permit more accurate decisions than the complete first field. As a check, 8192 independent pairs per drive simulated in real sine and cosine coordinates gave $60.14\%$ and $79.92\%$ for the disk and $74.49\%$ and $86.77\%$ for the full fields.
+
+An even sharper distinction emerges as the lattice grows. For local drift in the critical window above and fixed $h>0$, both factors in Eq.~\eqref{eq:filtersVI} approach one uniformly on the shrinking active disk. A fixed fraction of its $O(R^2)$ coordinates have $v_k$ bounded below by a positive constant. The product in Eq.~\eqref{eq:accuracyV} is therefore bounded by an exponentially decreasing function of $R^2$. Hence
+\begin{equation}
+ \boxed{F(K_R)\longrightarrow0,\qquad
+ p_*(K_R,h)\longrightarrow1.}
+ \label{eq:distinctionVI}
+\end{equation}
+The disk accumulates enough evidence to decide the direction with vanishing error probability, even as its share of total dissipation disappears. For the size sequence in Fig.~\ref{fig:recoveryVI}(d), with $\omega=0.03$ and $h=3$, the local disk accuracy rises from $54.09\%$ at $L=16$ to $97.17\%$ at $L=2048$, while its dissipation share falls from $12.30\%$ to $0.106\%$. Detecting a direction and accounting for the entropy produced are different experimental goals. 
+The distinction persists outside the critical window when $\alpha>1/2$. Criticality changes the growth needed for a long-wave decision.
+
+\subsection{What must a learner know?}
+
+What if the camera operator knows that the motion is local but does not know its speed or direction? Let $A_k$ be the signed area (the determinant of the two frame vectors) in one real Fourier plane, oriented so that positive frequency gives positive mean. Count each plane once. Instead of fitting one weight per plane, let each plane vote for a direction in the image:
+\[
+ U=\sum_k A_k\,(\sin k_x,\sin k_y)^\top .
+\]
+This choice follows from the exact likelihood. For angular frequency $\nu_k=w_x\sin k_x+w_y\sin k_y$, the coefficient multiplying $A_k$ is $q_b(k)\sin(h\nu_k)/\sinh(hq_b(k))$. On long waves in the critical window it approaches $\nu_k$ in relative terms wherever $\nu_k\ne0$. The two entries of $U$ thus allow a classifier to learn a common drift rather than each wave separately.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.98\textwidth]{Tests.pdf}
+\caption{\textbf{Which advantages survive realistic constraints?}
+(a) Logistic regression with 2 pooled or 470 free coefficients at $L=8192$. Dotted lines give Bayes accuracies and bars show pointwise 95\% intervals for the mean over 40 repeats.
+(b) Exact pair accuracy at $L=2048$ for 470 planes selected by radius or by known directional weights. The vertical axis starts at chance.
+(c) Independent noise in both frames at criticality, with fixed absolute or relative variance. Panels (a)--(c) allow 941 real coordinates including the mean.
+(d) Slopes of $\log V_L$ against $\log L$ for generalized dispersions with nonnegative effective power $s$. Symbols can overlap. See Supplemental Material for the protocol.}
+\label{fig:tests}
+\end{figure*}
+
+With 32 labeled pairs at criticality, logistic regression on $U$ reached $89.40\%$ accuracy against $65.30\%$ with 470 independent coefficients [Fig.~\ref{fig:tests}(a)]. The Bayes accuracy was $90.09\%$. Both learners saw the same images. The advantage depends on knowing which spatial relationships can share a coefficient. Stronger regularization helped the unrestricted learner at larger sample sizes.
+
+Can one labeled pair calibrate the direction of playback? Correlation detectors have a long history in motion estimation~\cite{potters94}. Centroid classifiers exploit replication across coordinates~\cite{hall10}. In particular, Schmidt \emph{et al.} used the signed training vector as the classifier in a Gaussian location model~\cite{schmidt18}. We apply that rule to a two-dimensional statistic whose entries are sums of dependent products within each independent plane. The question here is which spatial cutoff makes this statistic concentrate. In the critical window a growing disk contains many independent votes, even within one pair of images. Multiply the training vector by its playback label and use the sign of its dot product with the test vector. For any fixed nonzero local drift this rule has vanishing error on growing subextensive disks (Supplemental Material). The number of spatial measurements still grows. The label resolves a sign ambiguity. Without it, reversing the drift and both playback labels leaves the experiment unchanged. With a sign-symmetric drift prior, even an unlimited supply of unlabeled pairs cannot identify the absolute direction of playback. The Supplemental Material gives uniform moment bounds, a quadratic-form concentration estimate~\cite{rv13} and tests of drift mismatch.
+
+\subsection{What changes with the camera?}
+
+The low-pass constraint matters. When any set of complete planes is allowed, keeping the largest $v_k$ minimizes the error because every factor in the error integral decreases with its weight. At fixed mass the accuracy at $L=2048$ jumps from $66.77\%$ for the disk to $94.75\%$ for this oracle selection. At criticality the corresponding values are $90.07\%$ and $96.50\%$ [Fig.~\ref{fig:tests}(b)]. These rankings assume known parameters.
+
+Independent detector noise of fixed variance raises the cost of a target accuracy but preserves the bounded critical budget. Noise proportional in variance to each mode's power changes the exponent back to $1/2$ [Fig.~\ref{fig:tests}(c)]. This distinction arises because the decision depends on the small displacement between two large amplitudes. The scaling checks across three dimensions [Fig.~\ref{fig:tests}(d)] likewise point to the competition between motion and random innovations. Even a perfect camera can miss motion if its sampling clock is synchronized with the field.
